@@ -1,0 +1,2428 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAHy0lEQVR4nO2dzW3kOBSEOYsFjMFcfNlEHInjcAAGHMECDsBxOJJNxBdffPBtDwSEttSURLLee0V2ffBpfrpF8nORIinq1+/ff5IQ1/gr+gIEL5JDFJEcoojkEEUkhygiOUQRySGKSA5RRHKIIpJDFJEcoojkEEUkhyjyd/QFcPHw8lH6q//+/cfzShiQHGe56s3cxkiOLi6NmU8UyQFjEWUaSyQHnmkskRyGjG6JbmU9eHj52LkPokVy+DGcIpLDm4EUkRwxDKGI5IiEXBHJEQ+tIpKDBUI/JAcRbBEiOejg8eOXHqQ+g3+DMUyqSo5GfHSJVURyADAVJdAPyYHEyJIoPySHCXBLQvyQHD+4e3+++uffj68Nn4ZVxN8PyfGDkhwrqlwBKuLsh+T4wUk5LjkpCkoRTz8kxw8a5Fg4YwlEETc/NEMK4+79+dAtSLu6zcgpOX7Qkxwr9oOkv4Ed8kPJYcV+kPQ3rUN+SA5b9v3oVMTaD8lhjmmEmPohOZzYUYTWD8nhyo4fDGv0KySHNxZdjFF4SI4ALLoYCz8kRxj8fkiOSIyGqCg0Q3oMcNr0KqW51LYkAIolOaqxcOWqH83dBMoPydEO1hKgH5KDBeu1ukA/NCDt5fvxtW0T4Zarnmn3OQufT+vauH/7Ov/fISmyVS0qPCTHD7ZyrDjjSr8iED/65VC3Usfn05/8s/NvUL3MJQ0t3T8nJjka2VekcyBiPbNyEsnRxaEizZ+89cM/PCQHgB1Fwv3oQXLAsPCjn57wkBxI4H7EhofkAFPqYgLzozk8JIcJQD8Cw0NyWGHqhw+NM6SzvoTmcIa0lqszqpDHtWs7i4ZmAiRHPiCR5ww8KlC2hYQHsluRJVfZ+gEZnJI+K3vY/FLkEP+bl4YWMXxT04jvKVoNEVCdwufTn6ql/6vcvT87K2V+tzKQGVvu377yT/9HWXQu1nVbLUdnf3HmhBNCIJb051Bn1dW2Xcw8x6CKpMqNYYfELrscYivHfu5lRYazpCdC4PMopj2La3KUPBjRElSE1IaHZy3VyWF9gzqWJW1+wMOjiqoWJF1bmduPFbQjD0M5hr6JPU+DH9jwsKtnv+ToDIPDPd+3g1usknYrpaQ982SAP/2dC2fPQirHiq0NbIrU+kF18SUM11YcWKoYOzclMhXJwbzQytndcHK+Ha26ldUQ2m0MFeiHZ3qt6tPohoVxzME5OrOGsNSMcqyYtbPgL9cAclQROzKdbFw8mxwCiOQQRSSHKCI5RBHJIYpIDlFEcogikkMUmU2O2GlH/knPKgaQY7JpxwX+cjHKMcruYiyEpbaSY7VpwHPJMSrbPb93VZ/xLwC8kd3k03O+HRm7FUHCGHLwb9+t/Ub+0WiilaN/dObpR/jZCkb4yUG4DW5Q3GrSUA7sEDr8qUPgt2D7FLunAki7lQRKWms/IJ/P2aekWjli72bZjjxo++TYoWhVC7omR9RBJRZ+RJ0+6zl0s5UD3h32nLcEPDey+aPgsWH6GCLvmCOD7Y/7/cCGEO1oI1MtR+ewoz8V+897bPjVhzyLG35SQ23bmSdHf+5tf71Qp8Yetjfw+eztNffHhvWj7QFHMHw/vvbXy/3bF3AMAfmcHQY9OqwlOfxvaMn75gb8SxTzvpVDIOln1Lk4YNGhJJfjUmLuVlAJye9H1Fm2EBrlqM0oo/BI3H6g3uG1xeEdXilwngP4KjxOP4BmRC1o+8mxlX1iP0zNcDucrV2OwEW4kh8MipQuI/CGq7mlXLsVVHikcl1znuzTbEZgbKROOWJX8Nn8gJsBoaeNvAekwPBIu354KrLzdT1mxMZGan4j9SUNV7zVGVuJl5jOju8rGG5GZ7SzHG/ds+CS/2NJkdx+Pu8hX11SMySbsQHJkQjCI3OmTh2W3S0K4h8bKVCOZONHqvy1O3SlauxidP2o6q0FI0fCqY0a2zsns+llh8RGit0meLXMqEZ1e5Eg8ItQZqCAJUeCph+2XY1SxOEiozqUTLwcycWPDMQStwvD1mcDSDkS2nTrfuGkK1GXERsbCS5HGs2PcGjNSDzPrZTqgmQ6yAisGXDwcjTLe2t+wM2Ar4Piu5WMRQmn6WJ2dOcxI7m9APA8O7UzR4SMYkbiGXNc8vDyMWsXs9OVkIwzLrHqVjKdBZ6pi7EIjIzdlitbOZJxyYdQZD/taM1IDnIkxI3ZuBFiFxjJfpumhxzJviIIFTENjOSygddJjgSa2DmskXBLDofMPvUAwU+O5FgvIYqcuZMayIzkLEfCTQyfrCAHS07eXTsXHIK3HAm6cFBVU0BRqqZbosrbT4AcCb2w1FZlVa60Tb4xFLOHGDmSwcIj1etg5ihdmBzJbGE60JLJShQpRzLeuOBWp3OUYkuwHMlrYwu8ige97Cri5cj4r0lW1Tv55RnBIkei2RvHAIMZiWo/B0mNhMNTD0TJsXCzEcKjRYYoORbY6sgHwlIzJsfCjUQIoRYZajkyEytCq0VmADkykylCrkVmGDkyEygyhBaZweTIDKrIQFpkhpQjM5Aiw2mRGViOBVpLBnViYQY5FkgsGd2JhankWAixZBonFuaU45JZN1s4ML8cV4k6vHEsblQOcQbGhTdBguQQRSSHKCI5RBHJIYpIDlFEcogikkMUkRyiiOQQRSSHKCI5RJH/AaBs1GM8gvRbAAAAAElFTkSuQmCC" />
+  <meta name="apple-mobile-web-app-title" content="CARP" />
+  <title>CARP — Treino, Nutrição e Dados</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #09090b;
+      color: #f4f4f5;
+      margin: 0;
+      min-height: 100vh;
+    }
+    section.screen {
+      display: none !important;
+      width: 100%;
+      min-height: 100vh;
+    }
+    section.screen.active {
+      display: flex !important;
+      flex-direction: column;
+    }
+    .cal-day-both {
+      background: linear-gradient(135deg, rgba(236, 72, 153, 0.45) 50%, rgba(59, 130, 246, 0.45) 50%);
+      border-color: rgba(168, 85, 247, 0.7) !important;
+    }
+    .cal-day-musc {
+      background-color: rgba(59, 130, 246, 0.35);
+      border-color: rgba(59, 130, 246, 0.75) !important;
+    }
+    .cal-day-cardio {
+      background-color: rgba(236, 72, 153, 0.35);
+      border-color: rgba(236, 72, 153, 0.75) !important;
+    }
+    body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+    input,textarea,select{font-size:16px!important}
+    #screen-food-chat.active,#screen-treino-chat.active{height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));min-height:0}
+    @keyframes entrar{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    @keyframes surgir{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+    @keyframes chama{0%,100%{transform:scale(1) rotate(-3deg)}50%{transform:scale(1.14) rotate(3deg)}}
+    @keyframes brilho{0%,100%{box-shadow:0 0 0 0 rgba(16,185,129,.45)}50%{box-shadow:0 0 0 9px rgba(16,185,129,0)}}
+    @keyframes balanco{0%,85%,100%{transform:rotate(0)}90%{transform:rotate(-14deg)}95%{transform:rotate(14deg)}}
+    .screen.active>*{animation:entrar .22s ease backwards}
+    .screen.active>:nth-child(2){animation-delay:.03s}.screen.active>:nth-child(3){animation-delay:.06s}
+    .screen.active>:nth-child(4){animation-delay:.09s}.screen.active>:nth-child(n+5){animation-delay:.12s}
+    #meus-dados-grid>*,#food-grid>*{animation:surgir .2s ease backwards}
+    #meus-dados-grid>:nth-child(even),#food-grid>:nth-child(even){animation-delay:.04s}
+    #cal-grid>*{animation:surgir .18s ease backwards}
+    #food-msgs>*,#treino-msgs>*{animation:surgir .15s ease backwards}
+    #app-modal>div{animation:surgir .15s cubic-bezier(.2,1.4,.4,1)}
+    button{transition:transform .08s ease,filter .08s ease,background-color .25s}
+    button:active{transform:scale(.95);filter:brightness(1.15)}
+    .chama{display:inline-block;animation:chama 1.2s ease-in-out infinite}
+    #btn-iniciar-dia:not(:disabled){animation:brilho 2s infinite}
+    .trava-ia,.cadeado{display:inline-block;animation:balanco 4s infinite}
+    .trava-ia.hidden,.cadeado.hidden{display:none}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+    #nav{position:fixed;left:0;right:0;bottom:0;margin:auto;max-width:28rem;z-index:40;display:flex;background:rgba(9,9,11,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid #27272a;padding:8px 0 calc(8px + env(safe-area-inset-bottom))}
+    #nav.hidden{display:none}
+    #nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10px;color:#71717a}
+    #nav button.ativo{color:#34d399}
+    body.com-nav{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+    #splash{position:fixed;inset:0;z-index:100;background:#09090b;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;animation:sumir .3s .8s forwards;pointer-events:none}
+    #splash b{font-size:30px;letter-spacing:8px}#splash small{color:#71717a}
+    @keyframes sumir{to{opacity:0;visibility:hidden}}
+    .confete{position:fixed;top:-12px;width:8px;height:14px;z-index:90;pointer-events:none;animation:cair 1.6s ease-in forwards}
+    @keyframes cair{to{transform:translateY(105vh) rotate(540deg)}}
+    .anel{transition:stroke-dashoffset .5s}
+    @media (prefers-reduced-motion:reduce){#splash{display:none}.confete{display:none}}
+    .mic.gravando{background:#e11d48;animation:brilho 1s infinite}
+    #pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));z-index:45;background:#2563eb;color:#fff;font-weight:700;font-size:13px;padding:10px 18px;border-radius:99px;white-space:nowrap}
+    #pill.hidden{display:none}
+  </style>
+</head>
+<body data-v="2" class="bg-zinc-950 text-zinc-100 antialiased">
+  <div id="splash"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAHy0lEQVR4nO2dzW3kOBSEOYsFjMFcfNlEHInjcAAGHMECDsBxOJJNxBdffPBtDwSEttSURLLee0V2ffBpfrpF8nORIinq1+/ff5IQ1/gr+gIEL5JDFJEcoojkEEUkhygiOUQRySGKSA5RRHKIIpJDFJEcoojkEEUkhyjyd/QFcPHw8lH6q//+/cfzShiQHGe56s3cxkiOLi6NmU8UyQFjEWUaSyQHnmkskRyGjG6JbmU9eHj52LkPokVy+DGcIpLDm4EUkRwxDKGI5IiEXBHJEQ+tIpKDBUI/JAcRbBEiOejg8eOXHqQ+g3+DMUyqSo5GfHSJVURyADAVJdAPyYHEyJIoPySHCXBLQvyQHD+4e3+++uffj68Nn4ZVxN8PyfGDkhwrqlwBKuLsh+T4wUk5LjkpCkoRTz8kxw8a5Fg4YwlEETc/NEMK4+79+dAtSLu6zcgpOX7Qkxwr9oOkv4Ed8kPJYcV+kPQ3rUN+SA5b9v3oVMTaD8lhjmmEmPohOZzYUYTWD8nhyo4fDGv0KySHNxZdjFF4SI4ALLoYCz8kRxj8fkiOSIyGqCg0Q3oMcNr0KqW51LYkAIolOaqxcOWqH83dBMoPydEO1hKgH5KDBeu1ukA/NCDt5fvxtW0T4Zarnmn3OQufT+vauH/7Ov/fISmyVS0qPCTHD7ZyrDjjSr8iED/65VC3Usfn05/8s/NvUL3MJQ0t3T8nJjka2VekcyBiPbNyEsnRxaEizZ+89cM/PCQHgB1Fwv3oQXLAsPCjn57wkBxI4H7EhofkAFPqYgLzozk8JIcJQD8Cw0NyWGHqhw+NM6SzvoTmcIa0lqszqpDHtWs7i4ZmAiRHPiCR5ww8KlC2hYQHsluRJVfZ+gEZnJI+K3vY/FLkEP+bl4YWMXxT04jvKVoNEVCdwufTn6ql/6vcvT87K2V+tzKQGVvu377yT/9HWXQu1nVbLUdnf3HmhBNCIJb051Bn1dW2Xcw8x6CKpMqNYYfELrscYivHfu5lRYazpCdC4PMopj2La3KUPBjRElSE1IaHZy3VyWF9gzqWJW1+wMOjiqoWJF1bmduPFbQjD0M5hr6JPU+DH9jwsKtnv+ToDIPDPd+3g1usknYrpaQ982SAP/2dC2fPQirHiq0NbIrU+kF18SUM11YcWKoYOzclMhXJwbzQytndcHK+Ha26ldUQ2m0MFeiHZ3qt6tPohoVxzME5OrOGsNSMcqyYtbPgL9cAclQROzKdbFw8mxwCiOQQRSSHKCI5RBHJIYpIDlFEcogikkMUmU2O2GlH/knPKgaQY7JpxwX+cjHKMcruYiyEpbaSY7VpwHPJMSrbPb93VZ/xLwC8kd3k03O+HRm7FUHCGHLwb9+t/Ub+0WiilaN/dObpR/jZCkb4yUG4DW5Q3GrSUA7sEDr8qUPgt2D7FLunAki7lQRKWms/IJ/P2aekWjli72bZjjxo++TYoWhVC7omR9RBJRZ+RJ0+6zl0s5UD3h32nLcEPDey+aPgsWH6GCLvmCOD7Y/7/cCGEO1oI1MtR+ewoz8V+897bPjVhzyLG35SQ23bmSdHf+5tf71Qp8Yetjfw+eztNffHhvWj7QFHMHw/vvbXy/3bF3AMAfmcHQY9OqwlOfxvaMn75gb8SxTzvpVDIOln1Lk4YNGhJJfjUmLuVlAJye9H1Fm2EBrlqM0oo/BI3H6g3uG1xeEdXilwngP4KjxOP4BmRC1o+8mxlX1iP0zNcDucrV2OwEW4kh8MipQuI/CGq7mlXLsVVHikcl1znuzTbEZgbKROOWJX8Nn8gJsBoaeNvAekwPBIu354KrLzdT1mxMZGan4j9SUNV7zVGVuJl5jOju8rGG5GZ7SzHG/ds+CS/2NJkdx+Pu8hX11SMySbsQHJkQjCI3OmTh2W3S0K4h8bKVCOZONHqvy1O3SlauxidP2o6q0FI0fCqY0a2zsns+llh8RGit0meLXMqEZ1e5Eg8ItQZqCAJUeCph+2XY1SxOEiozqUTLwcycWPDMQStwvD1mcDSDkS2nTrfuGkK1GXERsbCS5HGs2PcGjNSDzPrZTqgmQ6yAisGXDwcjTLe2t+wM2Ar4Piu5WMRQmn6WJ2dOcxI7m9APA8O7UzR4SMYkbiGXNc8vDyMWsXs9OVkIwzLrHqVjKdBZ6pi7EIjIzdlitbOZJxyYdQZD/taM1IDnIkxI3ZuBFiFxjJfpumhxzJviIIFTENjOSygddJjgSa2DmskXBLDofMPvUAwU+O5FgvIYqcuZMayIzkLEfCTQyfrCAHS07eXTsXHIK3HAm6cFBVU0BRqqZbosrbT4AcCb2w1FZlVa60Tb4xFLOHGDmSwcIj1etg5ihdmBzJbGE60JLJShQpRzLeuOBWp3OUYkuwHMlrYwu8ige97Cri5cj4r0lW1Tv55RnBIkei2RvHAIMZiWo/B0mNhMNTD0TJsXCzEcKjRYYoORbY6sgHwlIzJsfCjUQIoRYZajkyEytCq0VmADkykylCrkVmGDkyEygyhBaZweTIDKrIQFpkhpQjM5Aiw2mRGViOBVpLBnViYQY5FkgsGd2JhankWAixZBonFuaU45JZN1s4ML8cV4k6vHEsblQOcQbGhTdBguQQRSSHKCI5RBHJIYpIDlFEcogikkMUkRyiiOQQRSSHKCI5RJH/AaBs1GM8gvRbAAAAAElFTkSuQmCC" alt="" width="110" height="110" style="border-radius:26px" /><b>CARP</b><small>Centro de Alto Rendimento Pessoal</small></div>
+
+  <div class="mx-auto w-full max-w-md min-h-screen bg-zinc-950 relative shadow-2xl border-x border-zinc-900">
+
+    <!-- ========================================== -->
+    <!-- TELA: BOAS-VINDAS / INÍCIO DO APP          -->
+    <!-- ========================================== -->
+    <section id="screen-welcome" class="screen p-6 justify-between">
+      <div class="pt-10 space-y-4">
+        <span class="inline-block rounded-full bg-emerald-500/15 border border-emerald-500/30 px-3 py-1 text-[11px] font-bold text-emerald-400">CARP • v2</span>
+        <h1 class="text-3xl font-extrabold tracking-tight text-white">Seu controle completo de treino, nutrição e dados.</h1>
+        <p class="text-sm text-zinc-400 leading-relaxed">Configure seu perfil em 5 passos rápidos para acompanhar calorias, evolução corporal, treinos e relatórios diários.</p>
+      </div>
+      <div class="space-y-3 pb-6">
+        <button type="button" onclick="goToScreen('screen-step-1')" class="w-full rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-4 text-sm shadow-lg transition cursor-pointer">Começar configuração</button>
+      </div>
+      <button type="button" onclick="document.getElementById('backup-arquivo').click()" class="mt-3 w-full py-3 text-sm font-bold text-zinc-300 underline">Já tenho um backup</button>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- ETAPA 1 DE 5: DADOS PESSOAIS               -->
+    <!-- ========================================== -->
+    <section id="screen-step-1" class="screen p-5 pb-10">
+      <div class="flex items-center justify-between mb-5">
+        <button type="button" onclick="goToScreen('screen-welcome')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Voltar</button>
+        <span class="text-xs font-semibold text-zinc-400">Etapa 1 de 5</span>
+        <span class="w-14"></span>
+      </div>
+      <h2 class="text-xl font-extrabold text-white mb-1">Seus dados pessoais</h2>
+      <p class="text-xs text-zinc-400 mb-5">Essas informações ajustam seus cálculos de metabolismo e relatórios.</p>
+
+      <div class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Nome</label>
+          <input id="input-nome" type="text" placeholder="Ex.: Mateus" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Data de nascimento</label>
+          <div class="flex items-center gap-2">
+            <input id="input-data-nascimento" type="date" oninput="atualizarPreviewIdadeEtapa1()" class="flex-1 rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+            <div id="preview-idade-etapa1" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-3 text-xs font-bold text-emerald-400 whitespace-nowrap">-- anos</div>
+          </div>
+          <p class="mt-1.5 text-[11px] text-zinc-500 leading-relaxed">Usamos ano, mês e dia para calcular sua idade proporcional (ex.: 17 anos e 6 meses = 17,5 anos). Ela é atualizada automaticamente a cada novo dia iniciado.</p>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Sexo biológico</label>
+          <select id="input-sexo" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500">
+            <option value="Masculino">Masculino</option>
+            <option value="Feminino">Feminino</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="mt-auto pt-8">
+        <button type="button" onclick="saveStep1()" class="w-full rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-3.5 text-sm cursor-pointer">Continuar</button>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- ETAPA 2 DE 5: MEDIDAS E IMC                -->
+    <!-- ========================================== -->
+    <section id="screen-step-2" class="screen p-5 pb-10">
+      <div class="flex items-center justify-between mb-5">
+        <button type="button" onclick="goToScreen('screen-step-1')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Voltar</button>
+        <span class="text-xs font-semibold text-zinc-400">Etapa 2 de 5</span>
+        <span class="w-14"></span>
+      </div>
+      <h2 class="text-xl font-extrabold text-white mb-1">Suas medidas</h2>
+      <p class="text-xs text-zinc-400 mb-5">Preencha peso e altura para calcular seu IMC em tempo real.</p>
+
+      <div class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Peso inicial (kg)</label>
+          <input id="input-peso" type="number" step="0.1" oninput="atualizarPreviewIMCEtapa2()" placeholder="Ex.: 75.0" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Altura (cm)</label>
+          <input id="input-altura" type="number" oninput="atualizarPreviewIMCEtapa2()" placeholder="Ex.: 178" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">% de Gordura corporal (BF - opcional)</label>
+          <input id="input-bf" type="number" step="0.1" placeholder="Ex.: 15.0" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+        </div>
+
+        <!-- Bloco IMC estilo barra de pH -->
+        <div class="rounded-2xl border border-zinc-800 bg-zinc-900 p-4 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-zinc-400">Seu IMC estimado</span>
+            <span id="preview-imc-valor" class="text-sm font-extrabold text-white">--</span>
+          </div>
+          <div class="relative pt-4 pb-1">
+            <div id="preview-imc-seta" class="absolute top-0 -translate-x-1/2 text-xs text-white transition-all duration-300" style="left: 50%;">▼</div>
+            <div class="h-3 w-full rounded-full overflow-hidden" style="background: linear-gradient(to right, #38bdf8 0%, #22c55e 25%, #22c55e 48%, #eab308 55%, #f97316 72%, #ef4444 100%);"></div>
+            <div class="flex justify-between text-[10px] text-zinc-400 mt-1">
+              <span>Magro</span>
+              <span>Saudável</span>
+              <span>Sobrepeso</span>
+              <span>Obesidade</span>
+            </div>
+          </div>
+          <p id="preview-imc-faixa" class="text-[11px] text-zinc-400">Preencha peso e altura para calcular seu IMC.</p>
+        </div>
+      </div>
+
+      <div class="mt-auto pt-8">
+        <button type="button" onclick="saveStep2()" class="w-full rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-3.5 text-sm cursor-pointer">Continuar</button>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- ETAPA 3 DE 5: OBJETIVO E ROTINA            -->
+    <!-- ========================================== -->
+    <section id="screen-step-3" class="screen p-5 pb-10">
+      <div class="flex items-center justify-between mb-5">
+        <button type="button" onclick="goToScreen('screen-step-2')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Voltar</button>
+        <span class="text-xs font-semibold text-zinc-400">Etapa 3 de 5</span>
+        <span class="w-14"></span>
+      </div>
+      <h2 class="text-xl font-extrabold text-white mb-1">Objetivo e rotina</h2>
+      <p class="text-xs text-zinc-400 mb-5">Conte como é a sua frequência semanal e experiência de treino.</p>
+
+      <div class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Objetivo principal</label>
+          <select id="input-objetivo" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500">
+            <option value="Hipertrofia / Ganho de massa">Hipertrofia / Ganho de massa</option>
+            <option value="Emagrecimento / Definição">Emagrecimento / Definição</option>
+            <option value="Recomposição corporal">Recomposição corporal</option>
+            <option value="Saúde e condicionamento">Saúde e condicionamento</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Frequência semanal (dias — apenas números)</label>
+          <input id="input-frequencia" type="text" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" placeholder="Ex.: 5" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Tempo que treina (meses)</label>
+          <input id="input-tempo-treino" type="number" placeholder="Ex.: 12" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+        </div>
+        <div class="space-y-2">
+          <label class="block text-xs font-semibold text-zinc-300">Cardio / Esportes que pratica</label>
+          <input id="input-cardio" type="text" placeholder="Ex.: Corrida, natação, futebol..." class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500 disabled:opacity-40 disabled:cursor-not-allowed" />
+          <button id="btn-sem-cardio" type="button" onclick="toggleSemCardio()" class="w-full rounded-xl border border-zinc-700 bg-zinc-800/80 hover:bg-zinc-700 py-2.5 px-3 text-xs font-medium text-zinc-200 transition cursor-pointer">Não faço cardio / Não pratico esportes</button>
+        </div>
+      </div>
+
+      <div class="mt-auto pt-8">
+        <button type="button" onclick="saveStep3()" class="w-full rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-3.5 text-sm cursor-pointer">Continuar</button>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- ETAPA 4 DE 5: FICHA DE TREINO              -->
+    <!-- ========================================== -->
+    <section id="screen-step-4" class="screen p-5 pb-10">
+      <div class="flex items-center justify-between mb-5">
+        <button type="button" onclick="goToScreen('screen-step-3')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Voltar</button>
+        <span class="text-xs font-semibold text-zinc-400">Etapa 4 de 5</span>
+        <span class="w-14"></span>
+      </div>
+      <h2 class="text-xl font-extrabold text-white mb-1">Sua ficha de treino</h2>
+      <p class="text-xs text-zinc-400 mb-3">Escreva seus treinos (A, B, C...) ou envie uma foto da ficha.</p>
+
+      <div class="rounded-xl border border-red-500/40 bg-red-950/35 p-3 mb-4">
+        <p class="text-[11px] text-red-300 leading-relaxed">
+          <strong>Importante:</strong> informe toda a sua divisão de treino, os exercícios e a <strong>carga/peso que você usa</strong> de forma completa. Essa descrição será enviada para uma inteligência artificial e é extremamente importante para montar seus treinos, recomendações e avisos personalizados.
+        </p>
+      </div>
+
+      <div class="rounded-2xl border border-purple-500/40 bg-purple-950/30 p-4 space-y-2">
+        <div class="text-sm font-bold text-white">✨ Ativar o Gemini (opcional)</div>
+        <p class="text-[11px] text-zinc-400">Com a chave do Google AI Studio, ele organiza seu treino (texto ou foto) e estima as calorias. No plano grátis, o Google pode usar o que for enviado. Para pular, deixe em branco.</p>
+        <input id="cadastro-key" type="password" autocomplete="off" placeholder="Cole sua chave" class="w-full rounded-xl border border-zinc-700 bg-zinc-900 px-3 py-2 text-white" />
+        <button type="button" onclick="salvarChave('cadastro-key')" class="w-full rounded-xl bg-purple-600 py-2 text-xs font-bold text-white">Aplicar</button>
+      </div>
+      <textarea id="input-treino-texto" rows="7" placeholder="Treino A: Supino reto 4x10 (60kg), Tríceps pulley 3x12 (25kg)..." class="w-full rounded-xl border border-zinc-800 bg-zinc-900 p-3.5 text-xs text-white outline-none focus:border-emerald-500"></textarea>
+
+      <div class="mt-3 space-y-2">
+        <label class="block text-xs font-semibold text-zinc-400">Ou envie uma foto da ficha (opcional)</label>
+        <input type="file" accept="image/*" onchange="handleTreinoFotoUpload(event)" class="block w-full text-xs text-zinc-400 file:mr-3 file:rounded-xl file:border-0 file:bg-zinc-800 file:px-3 file:py-2 file:text-xs file:font-semibold file:text-zinc-200 hover:file:bg-zinc-700" />
+        <div id="treino-foto-preview"></div>
+      </div>
+
+      <div class="mt-auto pt-8">
+        <button type="button" onclick="saveStep4()" class="w-full rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-3.5 text-sm cursor-pointer">Continuar</button>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- ETAPA 5 DE 5: METAS DIÁRIAS                -->
+    <!-- ========================================== -->
+    <section id="screen-step-5" class="screen p-5 pb-10">
+      <div class="flex items-center justify-between mb-5">
+        <button type="button" onclick="goToScreen('screen-step-4')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Voltar</button>
+        <span class="text-xs font-semibold text-zinc-400">Etapa 5 de 5</span>
+        <span class="w-14"></span>
+      </div>
+      <h2 class="text-xl font-extrabold text-white mb-1">Suas metas diárias</h2>
+      <p class="text-xs text-zinc-400 mb-5">Defina seus alvos de calorias, água e proteína.</p>
+
+      <div class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Meta calórica (kcal)</label>
+          <input id="input-meta-kcal" type="number" placeholder="2600" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Meta de água (L)</label>
+          <input id="input-meta-agua" type="number" step="0.1" placeholder="2.5" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Meta de proteína (g)</label>
+          <input id="input-meta-prot" type="number" placeholder="140" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-sm text-white outline-none focus:border-emerald-500" />
+        </div>
+      </div>
+
+      <div class="mt-auto pt-8">
+        <button type="button" onclick="saveStep5()" class="w-full rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-3.5 text-sm cursor-pointer">Finalizar e abrir o app</button>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA PRINCIPAL: HOME                       -->
+    <!-- ========================================== -->
+    <section id="screen-home" class="screen p-5 pb-10 space-y-5">
+      <div class="flex items-center justify-between pt-2">
+        <div>
+          <h1 id="home-user-greeting" class="text-xl font-extrabold text-white">Olá, Atleta</h1>
+          <p id="home-dia-texto" class="text-xs text-zinc-400">Nenhum dia iniciado</p>
+        </div>
+        <span id="home-dia-badge" class="rounded-full bg-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-300">Aguardando</span>
+      </div>
+
+      <div id="hero" class="rounded-3xl border border-zinc-800 p-5" style="background:linear-gradient(145deg,#18181b,#0f172a)"></div>
+
+      <button id="btn-iniciar-dia" type="button" onclick="iniciarNovoDia()" class="w-full rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-4 text-base shadow-lg transition cursor-pointer">
+        Iniciar um novo dia
+      </button>
+
+      <div id="home-gfit-warning" class="hidden rounded-xl border border-amber-500/40 bg-amber-950/30 p-3 text-xs text-amber-300">
+        Inicie um novo dia antes de usar o chat do GFit.
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <button type="button" onclick="openAlimentacao()" style="border-color:#34d39955;background:#34d39914" class="col-span-2 rounded-2xl border border-emerald-500/40 bg-emerald-950/30 p-4 text-left cursor-pointer"><div class="text-xl"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v18M4 3v5a3 3 0 006 0V3M17 3c-3 3-3 9 0 10v8"/></svg></div><div class="text-sm font-bold text-white">Alimentação</div><div class="text-[11px] text-zinc-400">Refeições e hidratação</div></button>
+        <button type="button" onclick="openTreinarScreen()" style="border-color:#60a5fa55;background:#60a5fa14" class="order-first col-span-2 rounded-2xl border border-blue-500/40 bg-blue-950/40 p-4 text-left cursor-pointer"><div class="text-xl"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg></div><div class="text-sm font-bold text-white">Treinar</div><div class="text-[11px] text-zinc-400">Musculação e cardio</div></button>
+
+        <button type="button" onclick="openMeusTreinosScreen()" style="border-color:#60a5fa55;background:#60a5fa14" class="rounded-2xl border border-zinc-800 bg-zinc-900 hover:bg-zinc-800 p-4 text-left space-y-1 cursor-pointer">
+          <div class="text-xl"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></div>
+          <div class="text-sm font-bold text-white">Meus Treinos</div>
+          <div class="text-[11px] text-zinc-400">Fichas A, B, C...</div>
+        </button>
+
+        <button type="button" onclick="openRelatoriosScreen()" style="border-color:#22d3ee55;background:#22d3ee14" class="rounded-2xl border border-zinc-800 bg-zinc-900 hover:bg-zinc-800 p-4 text-left space-y-1 cursor-pointer">
+          <div class="text-xl"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-11"/></svg></div>
+          <div class="text-sm font-bold text-white">Relatórios</div>
+          <div class="text-[11px] text-zinc-400">Calendário e histórico</div>
+        </button>
+
+        <button type="button" onclick="openMeusDadosScreen()" style="border-color:#fbbf2455;background:#fbbf2414" class="rounded-2xl border border-zinc-800 bg-zinc-900 hover:bg-zinc-800 p-4 text-left space-y-1 cursor-pointer">
+          <div class="text-xl"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+          <div class="text-sm font-bold text-white">Meus Dados</div>
+          <div class="text-[11px] text-zinc-400">Composição e metas</div>
+        </button>
+
+        <button type="button" onclick="openCalendarioScreen()" style="border-color:#fb923c55;background:#fb923c14" class="rounded-2xl border border-zinc-800 bg-zinc-900 hover:bg-zinc-800 p-4 text-left space-y-1 cursor-pointer">
+          <div class="text-xl"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v15H5zM5 10h14M9 3v4M15 3v4"/></svg></div>
+          <div class="text-sm font-bold text-white">Calendário</div>
+          <div class="text-[11px] text-zinc-400">Cores por treino</div>
+        </button>
+
+        <button type="button" onclick="openAssistenteScreen()" style="border-color:#c084fc55;background:#c084fc14" class="col-span-2 rounded-2xl border border-zinc-800 bg-zinc-900 hover:bg-zinc-800 p-4 text-left space-y-1 cursor-pointer">
+          <div class="text-xl"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L5 14h6l-1 8 9-13h-6z"/></svg></div>
+          <div class="text-sm font-bold text-white">Registro rápido <span class="trava-ia">🔒</span></div>
+          <div class="text-[11px] text-zinc-400">Esqueceu de alguma tarefa ou fez alguma antes?</div>
+        </button>
+      </div>
+
+      <button type="button" onclick="goToScreen('screen-step-1')" class="w-full rounded-xl border border-zinc-800 bg-zinc-900/60 hover:bg-zinc-800 py-3 text-xs font-medium text-zinc-400 cursor-pointer">
+        Reconfigurar perfil (Etapas 1–5)
+      </button>
+      <button type="button" onclick="reiniciarApp(this)" class="w-full rounded-xl border border-red-500/50 bg-red-950/30 py-3 text-xs font-bold text-red-300">Apagar conta</button>
+      <div id="semana" class="mt-6 rounded-3xl border border-cyan-500/30 bg-cyan-950/30 p-5"></div>
+      <button type="button" onclick="goToScreen('screen-backup')" class="mt-3 w-full rounded-2xl border border-zinc-700 bg-zinc-900 p-4 text-left"><div class="text-sm font-bold text-white">💾 Backup ›</div><p id="backup-info" class="text-[11px] text-zinc-500"></p></button>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: TREINAR                              -->
+    <!-- ========================================== -->
+    <section id="screen-treinar" class="screen p-5 pb-10 space-y-4">
+      <div class="flex items-center justify-between mb-2">
+        <button type="button" onclick="goToScreen('screen-home')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Início</button>
+        <span class="text-sm font-bold text-white">Treinar</span>
+        <span class="w-14"></span>
+      </div>
+
+      <div id="treinar-lock-banner" class="hidden rounded-xl border border-amber-500/40 bg-amber-950/30 p-3 text-xs text-amber-300">
+        Inicie um novo dia na tela inicial para registrar treinos.
+      </div>
+
+      <button id="btn-treino-musculacao" type="button" onclick="iniciarCronometroTreino('musculacao')" class="w-full rounded-2xl border border-blue-500/40 bg-blue-950/35 hover:bg-blue-900/45 p-5 text-left space-y-1 transition cursor-pointer">
+        <div class="text-lg font-extrabold text-blue-300">🏋️ Musculação <span class="cadeado float-right">🔒</span></div>
+        <p class="text-xs text-zinc-300">Escolha sua ficha (A, B, C...) e inicie o cronômetro para calcular calorias.</p>
+      </button>
+
+      <button id="btn-treino-cardio" type="button" onclick="iniciarCronometroTreino('cardio')" class="w-full rounded-2xl border border-pink-500/40 bg-pink-950/35 hover:bg-pink-900/45 p-5 text-left space-y-1 transition cursor-pointer">
+        <div class="text-lg font-extrabold text-pink-300">🏃 Cardio ou Esporte <span class="cadeado float-right">🔒</span></div>
+        <p class="text-xs text-zinc-300">Converse com o GFit para estimar calorias gastas e desidratação.</p>
+      </button>
+
+      <div id="timer-card" class="hidden rounded-2xl border border-zinc-800 bg-zinc-900 p-4 text-center">
+        <div id="timer-display" class="text-2xl font-extrabold text-white">00:00</div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: ESCOLHER TREINO (MUSCULAÇÃO)         -->
+    <!-- ========================================== -->
+    <section id="screen-escolher-treino" class="screen p-5 pb-10 space-y-4">
+      <div class="flex items-center justify-between mb-2">
+        <button type="button" onclick="openTreinarScreen()" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Voltar</button>
+        <span class="text-sm font-bold text-white">Qual treino vai fazer?</span>
+        <span class="w-14"></span>
+      </div>
+      <div id="escolher-treino-lista" class="space-y-3"></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: TREINO EM ANDAMENTO (CRONÔMETRO)     -->
+    <!-- ========================================== -->
+    <section id="screen-backup" class="screen p-5 space-y-3">
+      <button type="button" onclick="goToScreen('screen-home')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300">← Início</button>
+      <h2 class="text-xl font-extrabold text-white">Backup</h2>
+      <p class="text-xs text-zinc-400">Salve uma cópia dos seus dados em um arquivo e restaure em outro celular. A chave do Gemini não vai no arquivo.</p>
+      <button type="button" onclick="salvarBackup()" class="w-full rounded-xl bg-zinc-100 py-3 text-sm font-bold text-zinc-950">💾 Salvar backup</button>
+      <button type="button" onclick="document.getElementById('backup-arquivo').click()" class="w-full rounded-xl border border-zinc-700 py-3 text-sm font-bold text-zinc-200">📂 Restaurar backup</button>
+    </section>
+    <section id="screen-treino-fim" class="screen p-5 space-y-4">
+      <h2 class="text-xl font-extrabold text-white">Treino concluído 💪</h2>
+      <div id="fim-dados" class="grid grid-cols-2 gap-3"></div>
+      <button type="button" onclick="abrirAssistenteTreino()" class="w-full rounded-2xl bg-purple-600 py-4 text-sm font-bold text-white">Assistente</button>
+      <div id="fim-chat" class="hidden space-y-2 rounded-2xl border border-purple-500/40 bg-purple-950/30 p-4">
+        <p class="text-sm text-white">Esse treino teve algo de diferente? Se não teve, é só concluir.</p>
+        <div id="fim-msgs" class="space-y-2 text-sm text-purple-200"></div>
+        <div class="flex gap-2"><input id="fim-input" placeholder="Ex.: pulei a rosca" class="min-w-0 flex-1 rounded-full bg-zinc-800 px-4 py-2.5 text-white" /><button type="button" onclick="ajustarTreino()" class="rounded-full bg-purple-600 px-4 text-xs font-bold text-white">Enviar</button></div>
+      </div>
+      <button type="button" onclick="goToScreen('screen-home')" class="w-full rounded-2xl border border-zinc-700 py-3 text-sm font-bold text-zinc-200">Concluir</button>
+    </section>
+    <section id="screen-treino-em-andamento" class="screen p-5 pb-10 space-y-4">
+      <button type="button" onclick="goToScreen('screen-home')" class="self-start rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300">← Sair (o treino continua)</button>
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 id="treino-ativo-titulo" class="text-xl font-extrabold text-white">Treino A</h2>
+          <p id="treino-ativo-legenda" class="text-xs text-zinc-400">Treino de peito, tríceps</p>
+        </div>
+        <div class="rounded-2xl border border-blue-500/40 bg-blue-950/40 px-4 py-2 text-right">
+          <div class="text-[10px] text-blue-300 uppercase font-semibold">Tempo</div>
+          <div id="treino-ativo-timer" class="text-lg font-extrabold text-white tabular-nums">00:00</div>
+        </div>
+      </div>
+
+      
+      <div id="treino-ativo-exercicios" class="space-y-2.5"></div>
+
+      <div class="mt-auto pt-4 flex gap-2">
+        <button type="button" onclick="finalizarTreinoAtivo()" class="flex-1 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-3.5 text-sm cursor-pointer">Finalizar treino</button>
+        <button type="button" onclick="cancelarTreinoAtivo()" class="rounded-2xl border border-zinc-700 bg-zinc-800 hover:bg-zinc-700 text-zinc-300 font-semibold px-4 py-3.5 text-xs cursor-pointer">Cancelar</button>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: CHAT GFIT CARDIO / ESPORTE           -->
+    <!-- ========================================== -->
+    <section id="screen-cardio-chat" class="screen p-5 pb-6">
+      <div class="flex items-center justify-between mb-4">
+        <button type="button" onclick="openTreinarScreen()" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Voltar</button>
+        <span class="text-sm font-bold text-white">GFit • Cardio / Esporte</span>
+        <span class="w-14"></span>
+      </div>
+
+      <div id="cardio-chat-messages" class="flex-1 overflow-y-auto space-y-3 mb-4 pr-1">
+        <div class="mr-4 rounded-2xl rounded-tl-sm border border-zinc-800 bg-zinc-900 p-3.5 text-xs leading-relaxed text-zinc-200">
+          Me conte qual cardio ou esporte você vai fazer (ou fez), o tempo e a intensidade. Exemplo: <em>"Vou jogar futebol society por 1h40"</em>.
+        </div>
+      </div>
+
+      <div class="flex gap-2">
+        <input id="cardio-chat-input" type="text" placeholder="Descreva sua atividade..." onkeydown="if(event.key==='Enter') enviarMensagemCardioGfit()" class="flex-1 rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-xs text-white outline-none focus:border-pink-500" />
+        <button id="cardio-chat-send-btn" type="button" onclick="enviarMensagemCardioGfit()" class="rounded-xl bg-pink-600 hover:bg-pink-500 px-4 text-xs font-bold text-white cursor-pointer">Enviar</button>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: ASSISTENTE RÁPIDO                    -->
+    <!-- ========================================== -->
+    <section id="screen-assistente" class="screen p-5 pb-10 space-y-4">
+      <div class="flex items-center justify-between mb-2">
+        <button type="button" onclick="goToScreen('screen-home')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Início</button>
+        <span class="text-sm font-bold text-white">Registro rápido</span>
+        <span class="w-14"></span>
+      </div>
+      <p class="text-xs text-zinc-400">Esqueceu de ligar o cronômetro? Descreva o treino rápido aqui.</p>
+      <textarea id="assistente-input" rows="4" placeholder="Ex.: Corrida 40 min 350 kcal" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 p-3.5 text-xs text-white outline-none focus:border-emerald-500"></textarea>
+      <button type="button" onclick="registrarViaAssistente()" class="w-full rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-3.5 text-sm cursor-pointer">Registrar treino</button>
+      <div id="assistente-feedback" class="hidden rounded-xl border border-emerald-500/40 bg-emerald-950/30 p-3 text-xs text-emerald-300"></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: MEUS TREINOS                         -->
+    <!-- ========================================== -->
+    <section id="screen-meus-treinos" class="screen p-5 pb-10 space-y-4">
+      <div class="flex items-center justify-between mb-2">
+        <button type="button" onclick="goToScreen('screen-home')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Início</button>
+        <span class="text-sm font-bold text-white">Meus Treinos</span>
+        <span class="w-14"></span>
+      </div>
+      <div id="meus-treinos-lista" class="space-y-3"></div>
+      <button type="button" onclick="openTreinoChat()" class="w-full rounded-2xl bg-purple-600 text-white font-bold py-4 text-sm">Ajuste de treino <span class="trava-ia">🔒</span></button>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: DETALHE DA FICHA DE TREINO           -->
+    <!-- ========================================== -->
+    <section id="screen-ficha-detalhe" class="screen p-5 pb-10 space-y-4">
+      <div class="flex items-center justify-between mb-2">
+        <button type="button" onclick="openMeusTreinosScreen()" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Meus Treinos</button>
+        <span id="ficha-detalhe-header" class="text-sm font-bold text-white">Treino</span>
+        <span class="w-14"></span>
+      </div>
+
+      <div>
+        <h2 id="ficha-detalhe-titulo" class="text-2xl font-extrabold text-white">Treino A</h2>
+        <p id="ficha-detalhe-legenda" class="text-sm text-zinc-400 mt-1">Treino de peito, tríceps</p>
+      </div>
+
+      <div id="ficha-detalhe-exercicios" class="space-y-2.5"></div>
+
+      <button id="btn-abrir-ajuste-ficha" type="button" onclick="toggleAjusteFicha(true)" class="w-full rounded-2xl border border-zinc-700 bg-zinc-800 hover:bg-zinc-700 text-white font-bold py-3.5 text-sm cursor-pointer">
+        Ajustar treino
+      </button>
+
+      <div id="ficha-ajuste-box" class="hidden space-y-3 pt-2">
+        <label class="block text-xs font-semibold text-zinc-300">Edite os exercícios (um por linha, inclua séries e carga)</label>
+        <textarea id="ficha-ajuste-textarea" rows="6" class="w-full rounded-xl border border-zinc-700 bg-zinc-900 p-3 text-xs text-white outline-none focus:border-emerald-500"></textarea>
+        <div class="flex gap-2">
+          <button type="button" onclick="salvarAjusteFicha()" class="flex-1 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold py-3 text-xs cursor-pointer">Salvar ajuste</button>
+          <button type="button" onclick="toggleAjusteFicha(false)" class="flex-1 rounded-xl border border-zinc-700 bg-zinc-800 text-zinc-300 font-semibold py-3 text-xs cursor-pointer">Cancelar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: CALENDÁRIO                           -->
+    <!-- ========================================== -->
+    <section id="screen-calendario" class="screen p-5 pb-10 space-y-4">
+      <div class="flex items-center justify-between mb-2">
+        <button type="button" onclick="goToScreen('screen-home')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Início</button>
+        <span class="text-sm font-bold text-white">Calendário</span>
+        <span class="w-14"></span>
+      </div>
+
+      <div class="flex items-center justify-between rounded-2xl border border-zinc-800 bg-zinc-900 p-3">
+        <button type="button" onclick="mudarMesCalendario(-1)" class="rounded-lg bg-zinc-800 px-3 py-1.5 text-xs text-white cursor-pointer">‹</button>
+        <span id="cal-mes-titulo" class="text-sm font-bold text-white capitalize">Dezembro de 2026</span>
+        <button type="button" onclick="mudarMesCalendario(1)" class="rounded-lg bg-zinc-800 px-3 py-1.5 text-xs text-white cursor-pointer">›</button>
+      </div>
+
+      <div id="cal-grid" class="grid grid-cols-7 gap-1.5"></div>
+      <div id="streak-box" class="rounded-2xl border border-orange-500/40 bg-orange-950/40 p-4 flex items-center gap-4"></div>
+      <div class="rounded-2xl border border-zinc-800 bg-zinc-900 p-4 space-y-3 text-xs text-zinc-300"><div class="flex items-center gap-3"><span class="h-6 w-6 shrink-0 rounded-lg border cal-day-musc"></span>Azul: só musculação</div><div class="flex items-center gap-3"><span class="h-6 w-6 shrink-0 rounded-lg border cal-day-cardio"></span>Rosa: só cardio ou esporte</div><div class="flex items-center gap-3"><span class="h-6 w-6 shrink-0 rounded-lg border cal-day-both"></span>Azul e rosa: os dois no mesmo dia</div></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: RELATÓRIOS (CALENDÁRIO + HISTÓRICO)  -->
+    <!-- ========================================== -->
+    <section id="screen-relatorios" class="screen p-5 pb-10 space-y-4">
+      <div class="flex items-center justify-between">
+        <button type="button" onclick="goToScreen('screen-home')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300 cursor-pointer">← Início</button>
+        <span class="text-sm font-bold text-white">Relatórios</span>
+        <span class="w-14"></span>
+      </div>
+
+      <div class="rounded-2xl border border-zinc-800 bg-zinc-900 p-3.5 space-y-3">
+        <div class="flex items-center justify-between">
+          <button type="button" onclick="mudarMesRelatorios(-1)" class="rounded-lg bg-zinc-800 px-2.5 py-1 text-xs text-white cursor-pointer">‹</button>
+          <span id="rel-cal-mes-titulo" class="text-xs font-bold text-white capitalize">Dezembro de 2026</span>
+          <button type="button" onclick="mudarMesRelatorios(1)" class="rounded-lg bg-zinc-800 px-2.5 py-1 text-xs text-white cursor-pointer">›</button>
+        </div>
+        <div id="rel-cal-grid" class="grid grid-cols-7 gap-1"></div>
+      </div>
+
+      <div class="space-y-2.5">
+        <h3 class="text-xs font-semibold text-zinc-400 uppercase tracking-wider">Histórico de relatórios</h3>
+        <div id="relatorios-lista-dias" class="space-y-2.5"></div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: DETALHE DO RELATÓRIO (4 BLOCOS)      -->
+    <!-- ========================================== -->
+    <section id="screen-relatorio-detalhe" class="screen p-5 pb-10">
+      <div class="flex items-center justify-between mb-5">
+        <button type="button" onclick="openRelatoriosScreen()" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-medium text-zinc-300 hover:bg-zinc-800 cursor-pointer">← Relatórios</button>
+        <span id="rel-detalhe-titulo" class="text-sm font-bold text-white truncate max-w-[200px]">Relatório</span>
+        <span class="w-14"></span>
+      </div>
+
+      <div id="rel-detalhe-conteudo" class="space-y-3.5"></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TELA: MEUS DADOS (RELATÓRIO COMPLETO)      -->
+    <!-- ========================================== -->
+    <section id="screen-meus-dados" class="screen p-5 pb-10">
+      <div class="flex items-center justify-between mb-4">
+        <button type="button" onclick="goToScreen('screen-home')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-medium text-zinc-300 hover:bg-zinc-800 cursor-pointer">← Início</button>
+        <span class="text-sm font-bold text-white">Meus Dados</span>
+        <span class="w-14"></span>
+      </div>
+
+      <p class="text-xs text-zinc-400 mb-4">Relatório completo com estimativas calculadas a partir do seu perfil e registros.</p>
+
+      <div id="meus-dados-grid" class="grid grid-cols-2 gap-3"></div>
+      <div id="peso-box" class="rounded-2xl border border-amber-500/40 bg-amber-950/30 p-4 space-y-3"></div>
+    </section>
+
+    <section id="screen-alimentacao" class="screen p-5 pb-10 space-y-4">
+      <div class="flex items-center justify-between"><button type="button" onclick="goToScreen('screen-home')" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300">← Início</button><span class="text-base font-bold">Alimentação 🍎</span><span class="w-14"></span></div>
+      <p class="text-xs text-zinc-400">Conte o que comeu ou bebeu como numa conversa, com as quantidades. Ex.: “150g de arroz, 2 ovos e 500ml de água”.</p>
+      <button type="button" onclick="openFoodChat()" class="w-full rounded-2xl bg-emerald-500 text-zinc-950 font-extrabold py-4 text-sm">Registrar alimentação <span class="trava-ia">🔒</span></button>
+      <details class="rounded-2xl border border-purple-500/40 bg-purple-950/30 p-4"><summary class="text-sm font-bold">✨ Instalar o Gemini <span id="gemini-status" class="text-[11px] font-normal text-zinc-400"></span></summary>
+        <div class="mt-3 space-y-2"><p class="text-[11px] text-zinc-400">Crie sua chave no Google AI Studio (aistudio.google.com), cole abaixo e toque em Aplicar. No plano grátis, o Google pode usar o que você escrever.</p><input id="gemini-key" type="password" autocomplete="off" placeholder="Cole sua chave aqui" class="w-full rounded-xl border border-zinc-700 bg-zinc-900 px-3 py-2 text-white" /><button type="button" onclick="salvarChave()" class="w-full rounded-xl bg-purple-600 py-2 text-xs font-bold text-white">Aplicar</button><button type="button" onclick="removerChave()" class="w-full py-2 text-xs text-zinc-400 underline">Remover chave</button></div></details>
+      <h3 class="text-sm font-bold">⭐ Minhas Refeições</h3>
+      <div id="minhas-refeicoes" class="space-y-2"></div>
+      <h3 class="text-sm font-bold">Consumido hoje</h3>
+      <div id="food-grid" class="grid grid-cols-2 gap-3"></div>
+      <h3 class="text-sm font-bold">Hidratação</h3>
+      <div id="food-agua" class="rounded-2xl border border-sky-500/40 bg-sky-950/30 p-4"></div>
+      <div class="grid grid-cols-2 gap-3"><button type="button" onclick="addAgua(250)" class="rounded-xl bg-sky-600 py-3 text-sm font-bold text-white">+250 ml</button><button type="button" onclick="addAgua(500)" class="rounded-xl bg-sky-600 py-3 text-sm font-bold text-white">+500 ml</button></div>
+    </section>
+    <section id="screen-treino-chat" class="screen">
+      <div class="flex items-center gap-3 p-3 bg-zinc-900"><button type="button" onclick="openMeusTreinosScreen()" class="rounded-xl border border-zinc-800 px-3 py-2 text-xs">←</button><div><div class="text-sm font-bold">CARP Treinador 🏋️</div><div class="text-[11px] text-zinc-400">Gemini interpreta, o app monta</div></div></div>
+      <div id="treino-msgs" class="flex-1 overflow-y-auto p-3 space-y-2"></div>
+      <div class="flex gap-2 p-3 bg-zinc-900"><label class="rounded-full bg-zinc-800 px-3 py-2.5 cursor-pointer">📷<input type="file" accept="image/*" class="hidden" onchange="fotoTreino(this)" /></label><input id="treino-input" placeholder="Mensagem" enterkeyhint="send" onkeydown="if(event.key==='Enter')enviarTreino()" class="flex-1 min-w-0 rounded-full bg-zinc-800 px-4 py-2.5 outline-none" /><button type="button" onclick="enviarTreino()" class="rounded-full bg-purple-600 text-white font-bold px-4 text-xs">Enviar</button></div>
+    </section>
+    <section id="screen-food-chat" class="screen">
+      <div class="flex items-center gap-3 p-3 bg-zinc-900"><button type="button" onclick="openAlimentacao()" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300">←</button><div class="flex-1"><div class="text-sm font-bold">CARP Nutri 🍎</div><div id="ia-nome" class="text-[11px] text-zinc-400"></div></div><button type="button" onclick="desfazerRefeicao()" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs text-zinc-300">Desfazer</button></div>
+      <div id="food-msgs" class="flex-1 overflow-y-auto p-3 space-y-2"></div>
+      <div class="flex gap-2 p-3 bg-zinc-900"><input id="food-input" placeholder="Mensagem" enterkeyhint="send" onkeydown="if(event.key==='Enter')enviarComida()" class="flex-1 min-w-0 rounded-full bg-zinc-800 px-4 py-2.5 outline-none" /><button type="button" onclick="enviarComida()" class="rounded-full bg-emerald-500 text-zinc-950 font-bold px-4 text-xs">Enviar</button></div>
+    </section>
+  </div>
+
+  <input id="backup-arquivo" type="file" accept=".txt,.json" class="hidden" onchange="restaurarBackup(this)" />
+
+  <nav id="nav" class="hidden"><button type="button" data-tela="screen-home" onclick="goToScreen('screen-home')"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 9v11h14V9"/></svg><span>Início</span></button><button type="button" data-tela="screen-treinar" onclick="openTreinarScreen()"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg><span>Treinar</span></button><button type="button" data-tela="screen-alimentacao" onclick="openAlimentacao()"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v18M4 3v5a3 3 0 006 0V3M17 3c-3 3-3 9 0 10v8"/></svg><span>Comida</span></button><button type="button" data-tela="screen-calendario" onclick="openCalendarioScreen()"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v15H5zM5 10h14M9 3v4M15 3v4"/></svg><span>Calendário</span></button><button type="button" data-tela="screen-meus-dados" onclick="openMeusDadosScreen()"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Perfil</span></button></nav>
+
+  <button type="button" id="pill" onclick="goToScreen('screen-treino-em-andamento')" class="hidden"></button>
+
+  <!-- MODAL DE MENSAGEM -->
+  <div id="app-modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-5">
+    <div class="w-full max-w-sm rounded-2xl border border-zinc-700 bg-zinc-900 p-5 space-y-4 shadow-2xl">
+      <h3 id="modal-title" class="text-base font-bold text-white">Aviso</h3>
+      <p id="modal-body" class="text-xs text-zinc-300 leading-relaxed"></p>
+      <button type="button" onclick="closeModal()" class="w-full rounded-xl bg-white hover:bg-zinc-200 text-zinc-950 font-bold py-2.5 text-xs cursor-pointer">OK</button>
+    </div>
+  </div>
+
+  <!-- MODAL CONFIRMAÇÃO: INICIAR MUSCULAÇÃO -->
+  <div id="confirm-musc-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-5">
+    <div class="w-full max-w-sm rounded-2xl border border-zinc-700 bg-zinc-900 p-5 space-y-4 shadow-2xl">
+      <h3 class="text-base font-bold text-white">Iniciar Musculação?</h3>
+      <p class="text-xs text-zinc-300 leading-relaxed">
+        Só aperte este botão quando você estiver na academia, prestes a começar o seu treino. Um cronômetro será ativado para o cálculo de calorias.
+      </p>
+      <div class="flex gap-2">
+        <button type="button" onclick="confirmarInicioMusculacao()" class="flex-1 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold py-2.5 text-xs cursor-pointer">Confirmar</button>
+        <button type="button" onclick="fecharConfirmMusculacao()" class="flex-1 rounded-xl border border-zinc-700 bg-zinc-800 hover:bg-zinc-700 text-zinc-200 font-semibold py-2.5 text-xs cursor-pointer">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL INSTRUÇÃO: CARDIO OU ESPORTE -->
+  <div id="confirm-cardio-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-5">
+    <div class="w-full max-w-sm rounded-2xl border border-zinc-700 bg-zinc-900 p-5 space-y-4 shadow-2xl">
+      <h3 class="text-base font-bold text-white">Como registrar Cardio ou Esporte</h3>
+      <p class="text-xs text-zinc-300 leading-relaxed">
+        Aqui não será iniciado um cronômetro. Você vai entrar em um chat com o <strong>GFit</strong> e explicar qual atividade vai fazer (ou fez), o tempo e a intensidade — por exemplo: <em>"Vou jogar futebol society por 1h40"</em>. A IA vai calcular as calorias gastas, o nível de desidratação e salvar no seu dia.
+      </p>
+      <div class="flex gap-2">
+        <button type="button" onclick="confirmarInicioCardioChat()" class="flex-1 rounded-xl bg-pink-600 hover:bg-pink-500 text-white font-bold py-2.5 text-xs cursor-pointer">Entendi, ir para o chat</button>
+        <button type="button" onclick="fecharConfirmCardio()" class="flex-1 rounded-xl border border-zinc-700 bg-zinc-800 hover:bg-zinc-700 text-zinc-200 font-semibold py-2.5 text-xs cursor-pointer">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "carp_app_state_v2";
+
+    const DEFAULT_STATE = {
+      perfil: {
+        nome: "Mateus",
+        dataNascimento: "2008-06-27",
+        idade: 18.5,
+        sexo: "Masculino",
+        pesoInicial: 75.0,
+        alturaCm: 178,
+        bfPercent: 15.0,
+        objetivo: "Hipertrofia / Ganho de massa",
+        frequencia: "5",
+        tempoTreinoMeses: 12,
+        cardio: "Corrida leve",
+        semCardio: false,
+        treinoTexto:
+          "Treino A: Supino reto 4x10 (60kg), Supino inclinado halteres 3x12 (20kg), Tríceps pulley 3x12 (25kg)\n" +
+          "Treino B: Puxada alta 4x10 (50kg), Remada curvada 4x10 (40kg), Rosca direta 3x12 (14kg)\n" +
+          "Treino C: Agachamento livre 4x10 (70kg), Leg press 4x12 (160kg), Desenvolvimento ombros 3x12 (16kg)",
+        treinoFotoDataUrl: "",
+        metaKcal: 2600,
+        metaAguaL: 2.5,
+        metaProteinaG: 140
+      },
+      diaAtivo: null,
+      todayDraft: {
+        dateKey: "",
+        consumidasKcal: 0,
+        gastasKcal: 0,
+        proteinasG: 0,
+        treinos: []
+      },
+      relatoriosPorDia: {},
+      calendarMonth: {
+        year: new Date().getFullYear(),
+        month: new Date().getMonth()
+      }
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return { ...JSON.parse(JSON.stringify(DEFAULT_STATE)), perfil: {}, configurado: false };
+    }
+
+    let appState = loadState();
+    let timerInterval = null;
+    let timerSeconds = 0;
+    let timerTipo = null;
+    let timerNomeTreino = "";
+    let fichaEditandoIdx = 0;
+    let semCardioAtivo = false;
+
+    function reiniciarApp() {
+      const d = document.createElement("div");
+      d.id = "apagar-box";
+      d.className = "fixed inset-0 bg-black/80 flex items-center justify-center p-5";
+      d.style.zIndex = 80;
+      d.innerHTML = `<div class="w-full max-w-sm space-y-3 rounded-2xl border border-red-500/50 bg-zinc-900 p-5">
+        <h3 class="font-bold text-red-300">⚠️ Apagar conta</h3>
+        <p class="text-xs text-zinc-300">Perfil, treinos, refeições, histórico, datas de backup e a chave do Gemini serão apagados deste aparelho. Isso não pode ser desfeito.<br><br>Arquivos de backup já salvos no celular não são apagados pelo app. Exclua-os no app de arquivos se quiser.</p>
+        <label class="block text-xs text-zinc-400">Escreva <b>apagar</b> para confirmar<input id="apagar-texto" autocomplete="off" autocapitalize="off" class="mt-1 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-white" oninput="const ok = this.value.trim().toLowerCase() === 'apagar', b = document.getElementById('apagar-ok'); b.disabled = !ok; b.style.opacity = ok ? 1 : 0.4" /></label>
+        <button type="button" id="apagar-ok" disabled style="opacity:.4" onclick="apagarConta()" class="w-full rounded-xl bg-red-600 py-3 text-sm font-bold text-white">Apagar para sempre</button>
+        <button type="button" onclick="document.getElementById('apagar-box').remove()" class="w-full py-2 text-xs text-zinc-300">Cancelar</button></div>`;
+      document.body.appendChild(d);
+    }
+    function apagarConta() {
+      if (document.getElementById("apagar-texto").value.trim().toLowerCase() !== "apagar") return;
+      try { localStorage.removeItem(STORAGE_KEY); localStorage.removeItem(CHAVE_GEMINI); } catch (e) {}
+      location.reload();
+    }
+
+    function saveState() {
+      conferirMetas();
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); }
+      catch (e) { showModal("Não foi possível salvar", "O armazenamento do aparelho está cheio ou bloqueado."); }
+    }
+
+    function showModal(title, body) {
+      document.getElementById("modal-title").textContent = title;
+      document.getElementById("modal-body").textContent = body;
+      document.getElementById("app-modal").classList.remove("hidden");
+    }
+
+    function closeModal() {
+      document.getElementById("app-modal").classList.add("hidden");
+    }
+
+    function getTodayKey(date = new Date()) {
+      const y = date.getFullYear();
+      const m = String(date.getMonth() + 1).padStart(2, "0");
+      const d = String(date.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    function calculateProportionalAge(dateStr, refDate = new Date()) {
+      if (!dateStr) return Number(appState.perfil?.idade) || 18;
+      const parts = String(dateStr).split("-").map(Number);
+      if (parts.length !== 3 || parts.some(isNaN)) return Number(appState.perfil?.idade) || 18;
+      const birth = new Date(parts[0], parts[1] - 1, parts[2]);
+      const diffMs = refDate.getTime() - birth.getTime();
+      if (diffMs < 0) return 0;
+      const ageYears = diffMs / (365.2425 * 24 * 60 * 60 * 1000);
+      return Number(ageYears.toFixed(1));
+    }
+
+    function atualizarIdadeAutomatica() {
+      if (appState.perfil && appState.perfil.dataNascimento) {
+        appState.perfil.idade = calculateProportionalAge(appState.perfil.dataNascimento);
+      }
+    }
+
+    function atualizarPreviewIdadeEtapa1() {
+      const inp = document.getElementById("input-data-nascimento");
+      const out = document.getElementById("preview-idade-etapa1");
+      if (!inp || !out) return;
+      if (!inp.value) {
+        out.textContent = "-- anos";
+        return;
+      }
+      const idadeProp = calculateProportionalAge(inp.value);
+      out.textContent = `${String(idadeProp).replace(".", ",")} anos`;
+    }
+
+    function atualizarPreviewIMCEtapa2() {
+      const peso = Number(document.getElementById("input-peso")?.value);
+      const alturaCm = Number(document.getElementById("input-altura")?.value);
+      const valEl = document.getElementById("preview-imc-valor");
+      const faixaEl = document.getElementById("preview-imc-faixa");
+      const setaEl = document.getElementById("preview-imc-seta");
+      if (!valEl || !faixaEl || !setaEl) return;
+
+      if (!peso || !alturaCm || alturaCm <= 0) {
+        valEl.textContent = "--";
+        faixaEl.textContent = "Preencha peso e altura para calcular seu IMC.";
+        setaEl.style.left = "50%";
+        return;
+      }
+
+      const alturaM = alturaCm / 100;
+      const imc = peso / (alturaM * alturaM);
+      valEl.textContent = `${imc.toFixed(1).replace(".", ",")} kg/m²`;
+
+      let faixa = "Peso saudável";
+      let pct = 50;
+      if (imc < 18.5) {
+        faixa = "Abaixo do peso (Magro)";
+        pct = Math.max(4, Math.min(18, ((imc - 12) / (18.5 - 12)) * 20));
+      } else if (imc < 25) {
+        faixa = "Peso saudável";
+        pct = 20 + ((imc - 18.5) / (25 - 18.5)) * 28;
+      } else if (imc < 30) {
+        faixa = "Sobrepeso";
+        pct = 48 + ((imc - 25) / (30 - 25)) * 22;
+      } else {
+        faixa = "Obesidade";
+        pct = Math.min(96, 70 + ((imc - 30) / 10) * 30);
+      }
+
+      faixaEl.textContent = `Classificação estimada: ${faixa}`;
+      setaEl.style.left = `${pct.toFixed(1)}%`;
+    }
+
+    function applySemCardioUI(ativo) {
+      semCardioAtivo = Boolean(ativo);
+      const inp = document.getElementById("input-cardio");
+      const btn = document.getElementById("btn-sem-cardio");
+      if (!inp || !btn) return;
+
+      if (semCardioAtivo) {
+        inp.value = "";
+        inp.disabled = true;
+        inp.placeholder = "Desativado (não faz cardio/esportes)";
+        btn.className = "w-full rounded-xl border border-red-500/70 bg-red-600 hover:bg-red-500 py-2.5 px-3 text-xs font-bold text-white transition cursor-pointer";
+      } else {
+        inp.disabled = false;
+        inp.placeholder = "Ex.: Corrida, natação, futebol...";
+        btn.className = "w-full rounded-xl border border-zinc-700 bg-zinc-800/80 hover:bg-zinc-700 py-2.5 px-3 text-xs font-medium text-zinc-200 transition cursor-pointer";
+      }
+    }
+
+    function toggleSemCardio() {
+      applySemCardioUI(!semCardioAtivo);
+    }
+
+    function populateStepInputs(screenId) {
+      const p = appState.perfil || {};
+      if (screenId === "screen-step-1") {
+        document.getElementById("input-nome").value = p.nome ?? "";
+        document.getElementById("input-data-nascimento").value = p.dataNascimento ?? "";
+        atualizarPreviewIdadeEtapa1();
+        if (p.sexo) document.getElementById("input-sexo").value = p.sexo;
+      } else if (screenId === "screen-step-2") {
+        document.getElementById("input-peso").value = p.pesoInicial ?? "";
+        document.getElementById("input-altura").value = p.alturaCm ?? "";
+        document.getElementById("input-bf").value = p.bfPercent ?? "";
+        atualizarPreviewIMCEtapa2();
+      } else if (screenId === "screen-step-3") {
+        if (p.objetivo) document.getElementById("input-objetivo").value = p.objetivo;
+        document.getElementById("input-frequencia").value = String(p.frequencia ?? "").replace(/[^0-9]/g, "");
+        document.getElementById("input-tempo-treino").value = p.tempoTreinoMeses ?? "";
+        const isSemCardio = Boolean(p.semCardio) || p.cardio === "Não faço cardio / Não pratico esportes";
+        applySemCardioUI(isSemCardio);
+        if (!isSemCardio) {
+          document.getElementById("input-cardio").value = p.cardio ?? "";
+        }
+      } else if (screenId === "screen-step-4") {
+        document.getElementById("input-treino-texto").value = p.treinoTexto ?? "";
+        renderTreinoFotoPreview();
+      } else if (screenId === "screen-step-5") {
+        document.getElementById("input-meta-kcal").value = p.metaKcal ?? "";
+        document.getElementById("input-meta-agua").value = p.metaAguaL ?? "";
+        document.getElementById("input-meta-prot").value = p.metaProteinaG ?? "";
+      }
+    }
+
+    function atualizarTravasIA() {
+      const tem = !!lerChave();
+      document.querySelectorAll(".trava-ia").forEach((e) => e.classList.toggle("hidden", tem));
+    }
+    function exigirGemini() {
+      if (lerChave()) return true;
+      showModal("🔒 Gemini não ativado", "Essa função só funciona com o Gemini ativo. Vá em Alimentação → “Instalar o Gemini”, cole sua chave e toque em Aplicar.");
+      return false;
+    }
+
+    function goToScreen(screenId) {
+      atualizarTravasIA();
+      renderSequencia();
+      mostrarNav(screenId);
+      telaAtual = screenId;
+      mostrarPill();
+      if (/home|meus-treinos|treinar/.test(screenId)) calcularFichas();
+      pararGravacao(true);
+      document.querySelectorAll("section.screen").forEach((s) => s.classList.remove("active"));
+      const target = document.getElementById(screenId);
+      if (target) {
+        target.classList.add("active");
+        populateStepInputs(screenId);
+        if (screenId === "screen-home") refreshHomeUI();
+      }
+      window.scrollTo(0, 0);
+    }
+
+    function preencherDadosDeTesteEIrInicio() {
+      appState.perfil = JSON.parse(JSON.stringify(DEFAULT_STATE.perfil));
+      atualizarIdadeAutomatica();
+      appState.configurado = true;
+      saveState();
+      goToScreen("screen-home");
+      prepararFichas();
+    }
+
+    function saveStep1() {
+      appState.perfil.nome = document.getElementById("input-nome").value.trim() || "Atleta";
+      const nasc = document.getElementById("input-data-nascimento").value;
+      if (nasc) {
+        appState.perfil.dataNascimento = nasc;
+        appState.perfil.idade = calculateProportionalAge(nasc);
+      }
+      appState.perfil.sexo = document.getElementById("input-sexo").value;
+      saveState();
+      goToScreen("screen-step-2");
+    }
+
+    function saveStep2() {
+      appState.perfil.pesoInicial = Number(document.getElementById("input-peso").value) || 75.0;
+      appState.perfil.alturaCm = Number(document.getElementById("input-altura").value) || 178;
+      appState.perfil.bfPercent = Number(document.getElementById("input-bf").value) || 15.0;
+      saveState();
+      goToScreen("screen-step-3");
+    }
+
+    function saveStep3() {
+      appState.perfil.objetivo = document.getElementById("input-objetivo").value;
+      appState.perfil.frequencia = document.getElementById("input-frequencia").value.replace(/[^0-9]/g, "") || "0";
+      appState.perfil.tempoTreinoMeses = Number(document.getElementById("input-tempo-treino").value) || 0;
+      appState.perfil.semCardio = semCardioAtivo;
+      appState.perfil.cardio = semCardioAtivo
+        ? "Não faço cardio / Não pratico esportes"
+        : (document.getElementById("input-cardio").value.trim() || "Não informado");
+      saveState();
+      goToScreen("screen-step-4");
+    }
+
+    function handleTreinoFotoUpload(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const k = Math.min(1, 1200 / Math.max(img.width, img.height));
+          const c = document.createElement("canvas");
+          c.width = img.width * k; c.height = img.height * k;
+          c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+          appState.perfil.treinoFotoDataUrl = c.toDataURL("image/jpeg", 0.7);
+          saveState(); renderTreinoFotoPreview();
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function renderTreinoFotoPreview() {
+      const box = document.getElementById("treino-foto-preview");
+      if (!box) return;
+      if (appState.perfil.treinoFotoDataUrl) {
+        box.innerHTML = `<img src="${appState.perfil.treinoFotoDataUrl}" class="max-h-40 rounded-xl border border-zinc-700 object-cover" alt="Foto da ficha" />`;
+      } else {
+        box.innerHTML = "";
+      }
+    }
+
+    function saveStep4() {
+      appState.perfil.treinoTexto = document.getElementById("input-treino-texto").value.trim();
+      saveState();
+      goToScreen("screen-step-5");
+    }
+
+    function saveStep5() {
+      appState.perfil.metaKcal = Number(document.getElementById("input-meta-kcal").value) || 2600;
+      appState.perfil.metaAguaL = Number(document.getElementById("input-meta-agua").value) || 2.5;
+      appState.perfil.metaProteinaG = Number(document.getElementById("input-meta-prot").value) || 140;
+      appState.configurado = true;
+      saveState();
+      goToScreen("screen-home");
+    }
+
+    function refreshHomeUI() {
+      mostrarBackupInfo();
+      atualizarCadeados();
+      renderHero();
+      renderSemana();
+      const p = appState.perfil || {};
+      const greetingEl = document.getElementById("home-user-greeting");
+      const btn = document.getElementById("btn-iniciar-dia");
+      const txt = document.getElementById("home-dia-texto");
+      const badge = document.getElementById("home-dia-badge");
+      const warn = document.getElementById("home-gfit-warning");
+
+      if (greetingEl) {
+        greetingEl.textContent = `Olá, ${p.nome || "Atleta"}`;
+        const hoje = document.createElement("span");
+        hoje.className = "ml-2 text-xs font-normal text-zinc-400";
+        hoje.textContent = new Date().toLocaleDateString("pt-BR", { weekday: "short", day: "2-digit", month: "2-digit", year: "numeric" });
+        greetingEl.appendChild(hoje);
+      }
+
+      if (appState.diaAtivo) {
+        if (btn) {
+          btn.disabled = true;
+          btn.className = "w-full rounded-2xl bg-zinc-800 text-zinc-400 font-bold py-4 text-sm cursor-not-allowed";
+          btn.textContent = `Dia em andamento (iniciado às ${appState.diaAtivo.startedAt})`;
+        }
+        if (txt) txt.textContent = `Ativo • ${appState.diaAtivo.dateKey}`;
+        if (badge) {
+          badge.textContent = "Aberto";
+          badge.className = "rounded-full bg-emerald-500/20 px-2.5 py-1 text-[11px] font-semibold text-emerald-400";
+        }
+        if (warn) warn.classList.add("hidden");
+      } else {
+        if (btn) {
+          btn.disabled = false;
+          btn.className = "w-full rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold py-4 text-base shadow-lg transition cursor-pointer";
+          btn.textContent = "Iniciar um novo dia";
+        }
+        if (txt) txt.textContent = "Nenhum dia iniciado";
+        if (badge) {
+          badge.textContent = "Aguardando";
+          badge.className = "rounded-full bg-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-300";
+        }
+      }
+    }
+
+    function iniciarNovoDia() {
+      if (appState.diaAtivo) return;
+      const now = new Date();
+      atualizarIdadeAutomatica();
+      appState.diaAtivo = {
+        dateKey: getTodayKey(new Date(now.getTime() - 2 * 3600000)),
+        endsAt: fimDoDia(now),
+        startedAt: now.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })
+      };
+      appState.todayDraft = {
+        dateKey: getTodayKey(now),
+        consumidasKcal: 0,
+        gastasKcal: 0,
+        proteinasG: 0,
+        treinos: []
+      };
+      saveState();
+      refreshHomeUI();
+      showModal("Dia iniciado!", "Seu ciclo diário está aberto até às 02:00 da manhã. Sua idade foi atualizada automaticamente.");
+    }
+
+    function atualizarCadeados() {
+      const travado = !appState.diaAtivo;
+      document.querySelectorAll(".cadeado").forEach((c) => c.classList.toggle("hidden", !travado));
+      document.getElementById("treinar-lock-banner").classList.toggle("hidden", !travado);
+      ["btn-treino-musculacao", "btn-treino-cardio"].forEach((id) => document.getElementById(id).classList.toggle("opacity-50", travado));
+    }
+
+    function openTreinarScreen() {
+      if (appState.treinoAtivo) return goToScreen("screen-treino-em-andamento");
+      goToScreen("screen-treinar");
+      atualizarCadeados();
+    }
+
+    function iniciarCronometroTreino(tipo) {
+      if (!appState.diaAtivo) {
+        showModal("🔒 Bloqueado", "Volte à tela inicial e toque em “Iniciar um novo dia”. Depois disso, musculação e cardio são liberados.");
+        return;
+      }
+      if (tipo === "musculacao") {
+        document.getElementById("confirm-musc-modal").classList.remove("hidden");
+        return;
+      }
+      if (tipo === "cardio") {
+        document.getElementById("confirm-cardio-modal").classList.remove("hidden");
+        return;
+      }
+    }
+
+    function fecharConfirmCardio() {
+      document.getElementById("confirm-cardio-modal").classList.add("hidden");
+    }
+
+    function confirmarInicioCardioChat() {
+      fecharConfirmCardio();
+      goToScreen("screen-cardio-chat");
+    }
+
+    function adicionarBolhaCardioChat(html, isUser = false) {
+      const box = document.getElementById("cardio-chat-messages");
+      if (!box) return;
+      const div = document.createElement("div");
+      div.className = isUser
+        ? "ml-8 rounded-2xl rounded-tr-sm bg-pink-600 p-3.5 text-xs leading-relaxed text-white"
+        : "mr-4 rounded-2xl rounded-tl-sm border border-zinc-800 bg-zinc-900 p-3.5 text-xs leading-relaxed text-zinc-200";
+      div.innerHTML = html;
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function calcularCardioFallback(texto) {
+      const lower = texto.toLowerCase();
+      let mins = 45;
+      const hMatch = lower.match(/(\d+)\s*(?:h|hora|horas)\s*(?:e\s*)?(\d+)?/);
+      if (hMatch) {
+        mins = Number(hMatch[1]) * 60 + (hMatch[2] ? Number(hMatch[2]) : 0);
+      } else {
+        const mMatch = lower.match(/(\d+)\s*(?:min|minutos)/);
+        if (mMatch) mins = Number(mMatch[1]);
+      }
+
+      const peso = pesoAtual();
+      let met = 7.5;
+      if (/futebol|society|pelada|basquete|v[oô]lei/.test(lower)) met = 8.5;
+      else if (/corrida|correr|sprint|hiit/.test(lower)) met = 9.5;
+      else if (/caminhada|andar/.test(lower)) met = 3.8;
+      else if (/bike|bicicleta|ciclismo/.test(lower)) met = 7.0;
+      else if (/nata[cç][aã]o|nadar/.test(lower)) met = 8.0;
+
+      if (/intenso|forte|pesado/.test(lower)) met += 1.2;
+      else if (/leve|tranquilo|de boa/.test(lower)) met -= 1.2;
+
+      const kcal = Math.round(((met * 3.5 * peso) / 200) * mins);
+      const suorL = (mins / 60) * (met >= 8.5 ? 1.1 : 0.75);
+      const nivel = suorL >= 1.2 ? "Alta" : suorL >= 0.6 ? "Moderada" : "Leve";
+
+      return {
+        atividade: texto.slice(0, 42),
+        duracaoMin: mins,
+        kcal,
+        desidratacaoNivel: nivel,
+        suorLitros: Number(suorL.toFixed(2)),
+        recomendacao: `Reponha cerca de ${suorL.toFixed(2).replace(".", ",")}L de água (e eletrólitos se houver muito suor).`
+      };
+    }
+
+    let cardioPendente = "", cardioOcupado = false;
+    async function enviarMensagemCardioGfit() {
+      const inp = document.getElementById("cardio-chat-input"), btn = document.getElementById("cardio-chat-send-btn");
+      const novo = inp.value.trim();
+      if (!novo || cardioOcupado || !exigirGemini()) return;
+      cardioOcupado = true; inp.value = ""; btn.disabled = true;
+      const box = document.getElementById("cardio-chat-messages");
+      box.querySelectorAll(".confirmar-cardio").forEach((e) => e.remove());
+      const texto = cardioPendente ? `${cardioPendente}. ${novo}` : novo;
+      adicionarBolhaCardioChat(esc(novo), true);
+      adicionarBolhaCardioChat("Interpretando…");
+      const espera = box.lastChild;
+      try {
+        const d = await chamarGemini(`Interprete atividades físicas (cardio e esportes) em português do Brasil. Responda só JSON: {"atividades":[{"nome":"","duracaoMin":0,"met":0}],"pergunta":""}. Estime o MET pela atividade e intensidade. Se faltar a duração, deixe atividades vazio e pergunte. Não inclua o que a pessoa não fez ou ainda vai fazer.`, [{ text: texto }]);
+        espera.remove();
+        // IA local calcula calorias e suor
+        const lista = (d.atividades || []).map((t) => {
+          const mins = Math.round(Number(t.duracaoMin)), met = Math.min(18, Math.max(1.5, Number(t.met) || 5));
+          const suor = (mins / 60) * (met >= 8.5 ? 1.1 : 0.75);
+          return { tipo: "cardio", nome: String(t.nome || "Cardio").replace(/[<>]/g, "").slice(0, 40), duracaoMin: mins, kcal: Math.round((met * pesoAtual() * mins) / 60), desidratacao: `~${suor.toFixed(2).replace(".", ",")} L` };
+        }).filter((t) => t.duracaoMin > 0 && t.duracaoMin <= 1440);
+        if (!lista.length) {
+          cardioPendente = texto;
+          adicionarBolhaCardioChat(esc(d.pergunta || "Qual foi a atividade e por quanto tempo?"));
+        } else {
+          cardioPendente = "";
+          adicionarBolhaCardioChat(lista.map((t) => `<b>${esc(t.nome)}</b><br>${t.duracaoMin} min · ≈ ${t.kcal} kcal<br>Suor estimado: ${t.desidratacao}`).join("<br><br>"));
+          const acoes = document.createElement("div");
+          acoes.className = "confirmar-cardio";
+          box.appendChild(acoes);
+          botoesConfirmar(acoes, () => {
+            const r = relatorioHoje();
+            lista.forEach((t) => { r.treinos.push(t); r.gastasKcal += t.kcal; });
+            saveState(); adicionarBolhaCardioChat("Registrado ✓");
+          }, () => adicionarBolhaCardioChat("Descartado."));
+          box.scrollTop = box.scrollHeight;
+        }
+      } catch (e) {
+        espera.remove(); inp.value = novo;
+        adicionarBolhaCardioChat(esc(erroGemini(e)));
+      }
+      cardioOcupado = false; btn.disabled = false;
+    }
+
+    function fecharConfirmMusculacao() {
+      document.getElementById("confirm-musc-modal").classList.add("hidden");
+    }
+
+    function confirmarInicioMusculacao() {
+      fecharConfirmMusculacao();
+      openEscolherTreinoScreen();
+    }
+
+    function openEscolherTreinoScreen() {
+      goToScreen("screen-escolher-treino");
+      const list = document.getElementById("escolher-treino-lista");
+      const fichas = parseFichasFromTexto(appState.perfil.treinoTexto);
+      list.innerHTML = fichas
+        .map(
+          (f, idx) => `
+        <button type="button" onclick="iniciarTreinoEscolhido(${idx})" class="w-full rounded-2xl border border-zinc-800 bg-zinc-900 hover:bg-zinc-800 p-5 text-left transition cursor-pointer">
+          <div class="flex items-center justify-between">
+            <span class="text-xl font-extrabold text-white">${f.titulo}</span>
+            <span class="text-blue-400 text-sm font-bold">Iniciar →</span>
+          </div>
+          <p class="mt-1.5 text-sm text-zinc-400">${interpretarLegendaTreino(f)}</p>
+        </button>`
+        )
+        .join("");
+    }
+
+    function iniciarTreinoEscolhido(idx) {
+      const fichas = parseFichasFromTexto(appState.perfil.treinoTexto);
+      const f = fichas[idx] || fichas[0];
+      timerTipo = "musculacao";
+      timerNomeTreino = f.titulo;
+      timerSeconds = 0;
+
+      document.getElementById("treino-ativo-titulo").textContent = f.titulo;
+      document.getElementById("treino-ativo-legenda").textContent = interpretarLegendaTreino(f);
+
+      document.getElementById("treino-ativo-timer").textContent = "00:00";
+
+      appState.treinoAtivo = { idx, inicio: Date.now(), dateKey: appState.diaAtivo.dateKey, series: {} };
+      saveState();
+      renderExercicios();
+      ligarCronometro();
+
+      goToScreen("screen-treino-em-andamento");
+    }
+
+    function finalizarTreinoAtivo() {
+      clearInterval(timerInterval);
+      atualizarTimer();
+      const mins = Math.max(1, Math.round(timerSeconds / 60));
+      const idxFicha = appState.treinoAtivo?.idx;
+      const kcal = timerTipo === "musculacao" ? kcalDaFicha(idxFicha) : mins * 9;
+      const key = appState.treinoAtivo?.dateKey || getTodayKey();
+      const series = guardarCargas();
+      festejar("Treino concluído! 💪");
+      appState.treinoAtivo = null;
+      if (!appState.relatoriosPorDia[key]) {
+        appState.relatoriosPorDia[key] = { dateKey: key, consumidasKcal: 0, gastasKcal: 0, proteinasG: 0, treinos: [] };
+      }
+      appState.relatoriosPorDia[key].treinos.push({
+        tipo: timerTipo,
+        nome: timerNomeTreino || (timerTipo === "musculacao" ? "Musculação" : "Cardio / Esporte"),
+        duracaoMin: mins,
+        kcal,
+        series
+      });
+      appState.relatoriosPorDia[key].gastasKcal += kcal;
+      saveState();
+      document.getElementById("timer-card").classList.add("hidden");
+      openRelatoriosScreen();
+      showModal("Treino salvo!", `${timerNomeTreino || "Treino"}: ${mins} min registrados (~${kcal} kcal gastas).`);
+      abrirFimTreino(key);
+    }
+
+    function cancelarTreinoAtivo() {
+      clearInterval(timerInterval);
+      appState.treinoAtivo = null; saveState();
+      openTreinarScreen();
+    }
+
+    function openAssistenteScreen() {
+      if (!exigirGemini()) return;
+      document.getElementById("assistente-feedback").classList.add("hidden");
+      document.getElementById("assistente-input").value = "";
+      goToScreen("screen-assistente");
+    }
+
+    async function registrarViaAssistente() {
+      const campo = document.getElementById("assistente-input"), txt = campo.value.trim();
+      const fb = document.getElementById("assistente-feedback");
+      const aviso = (t) => { fb.textContent = t; fb.classList.remove("hidden"); };
+      if (!txt || !exigirGemini()) return;
+      aviso("Interpretando…");
+      try {
+        const d = await chamarGemini(`Interprete atividades físicas já feitas, em português. Responda só JSON: {"atividades":[{"nome":"","tipo":"cardio ou musculacao","duracaoMin":0,"met":0}],"pergunta":""}. Estime o MET pela atividade e intensidade. Se faltar a duração, deixe atividades vazio e pergunte. Não invente atividades.`, [{ text: txt }]);
+        if (campo.value.trim() !== txt) return;
+        // IA local calcula as calorias
+        const lista = (d.atividades || []).map((t) => {
+          const mins = Math.round(Number(t.duracaoMin)), met = Math.min(18, Math.max(1.5, Number(t.met) || 5));
+          return { tipo: t.tipo === "musculacao" ? "musculacao" : "cardio", nome: String(t.nome || "Atividade").replace(/[<>]/g, "").slice(0, 40), duracaoMin: mins, kcal: Math.round((met * pesoAtual() * mins) / 60) };
+        }).filter((t) => t.duracaoMin > 0 && t.duracaoMin <= 1440);
+        if (!lista.length) return aviso(d.pergunta || "Não identifiquei a atividade e o tempo.");
+        aviso(lista.map((t) => `${t.nome}: ${t.duracaoMin} min, ≈ ${t.kcal} kcal`).join(" | ") + " ");
+        botoesConfirmar(fb, () => {
+          const r = relatorioHoje();
+          lista.forEach((t) => { r.treinos.push(t); r.gastasKcal += t.kcal; });
+          saveState(); campo.value = ""; aviso("Registrado ✓");
+        }, () => aviso("Descartado."));
+      } catch (err) { aviso(erroGemini(err)); }
+    }
+
+    function parseFichasFromTexto(texto) {
+      const lines = (texto || "").split("\n").map((l) => l.trim()).filter(Boolean);
+      if (!lines.length) {
+        return [{ titulo: "Treino A", exercicios: ["Nenhum exercício cadastrado."] }];
+      }
+      return lines.map((line, i) => {
+        const parts = line.split(":");
+        const titulo = parts.length > 1 ? parts[0].trim() : `Treino ${String.fromCharCode(65 + i)}`;
+        const corpo = parts.length > 1 ? parts.slice(1).join(":") : line;
+        const exercicios = corpo.split(/,(?!\d)|;/).map((e) => e.trim()).filter(Boolean);
+        return { titulo, exercicios };
+      });
+    }
+
+    function interpretarLegendaTreino(ficha) {
+      const full = `${ficha.titulo} ${ficha.exercicios.join(" ")}`.toLowerCase();
+      const grupos = [];
+      if (/peito|supino|crucifixo|voador/.test(full)) grupos.push("peito");
+      if (/tr[ií]ceps|pulley|testa/.test(full)) grupos.push("tríceps");
+      if (/costas|puxada|remada|barra/.test(full)) grupos.push("costas");
+      if (/b[ií]ceps|rosca/.test(full)) grupos.push("bíceps");
+      if (/perna|agachamento|leg|extensora|flexora|panturrilha/.test(full)) grupos.push("pernas");
+      if (/ombro|desenvolvimento|eleva[cç][aã]o/.test(full)) grupos.push("ombros");
+      return grupos.length ? `Treino de ${grupos.join(", ")}` : "Treino geral";
+    }
+
+    // IA local: será trocada pelo Gemini
+    function organizarTreino(texto) {
+      const fichas = [];
+      for (const linha of texto.split("\n").map((l) => l.trim()).filter(Boolean)) {
+        const m = linha.match(/^treino\s+([a-z0-9]{1,2})(?![a-zà-ú0-9])\s*[:\-–]?\s*(.*)$/i);
+        if (m) fichas.push({ titulo: `Treino ${m[1].toUpperCase()}`, ex: [] });
+        else if (!fichas.length) fichas.push({ titulo: "Treino A", ex: [] });
+        const resto = (m ? m[2] : linha).replace(/[,;]+$/, "").trim();
+        if (resto) fichas[fichas.length - 1].ex.push(resto);
+      }
+      return fichas.filter((f) => f.ex.length).map((f) => `${f.titulo}: ${f.ex.join(", ")}`).join("\n");
+    }
+
+    function openMeusTreinosScreen() {
+      goToScreen("screen-meus-treinos");
+      const list = document.getElementById("meus-treinos-lista");
+      const fichas = parseFichasFromTexto(appState.perfil.treinoTexto);
+      list.innerHTML = fichas
+        .map(
+          (f, idx) => `
+        <button type="button" onclick="openFichaDetalhe(${idx})" class="w-full rounded-2xl border border-zinc-800 bg-zinc-900 hover:bg-zinc-800 p-5 text-left transition cursor-pointer">
+          <div class="flex items-center justify-between">
+            <span class="text-xl font-extrabold text-white">${f.titulo}</span>
+            <span class="text-zinc-400 text-xl">›</span>
+          </div>
+          <p class="mt-1.5 text-sm text-zinc-400">${interpretarLegendaTreino(f)}</p>
+        </button>`
+        )
+        .join("");
+      [...document.getElementById("meus-treinos-lista").children].forEach((card, i) => {
+        const f = fichasAtuais()[i], k = f && appState.kcalFichas?.[chaveFicha(f)];
+        if (k) card.insertAdjacentHTML("beforeend", `<div class="mt-2 text-xs font-bold text-orange-300">🔥 ≈ ${k} kcal por treino</div>`);
+      });
+    }
+
+    function openFichaDetalhe(idx) {
+      fichaEditandoIdx = idx;
+      const fichas = parseFichasFromTexto(appState.perfil.treinoTexto);
+      const f = fichas[idx] || fichas[0];
+      document.getElementById("ficha-detalhe-header").textContent = f.titulo;
+      document.getElementById("ficha-detalhe-titulo").textContent = f.titulo;
+      document.getElementById("ficha-detalhe-legenda").textContent = interpretarLegendaTreino(f);
+      document.getElementById("ficha-detalhe-exercicios").innerHTML = f.exercicios
+        .map((ex) => `<div class="rounded-xl border border-zinc-800 bg-zinc-950/80 px-4 py-3 text-sm text-zinc-200">${ex}</div>`)
+        .join("");
+      document.getElementById("ficha-ajuste-textarea").value = f.exercicios.join("\n");
+      toggleAjusteFicha(false);
+      goToScreen("screen-ficha-detalhe");
+    }
+
+    function toggleAjusteFicha(show) {
+      document.getElementById("ficha-ajuste-box").classList.toggle("hidden", !show);
+      document.getElementById("btn-abrir-ajuste-ficha").classList.toggle("hidden", show);
+    }
+
+    function salvarAjusteFicha() {
+      const fichas = parseFichasFromTexto(appState.perfil.treinoTexto);
+      const novasLinhas = document
+        .getElementById("ficha-ajuste-textarea")
+        .value.split("\n")
+        .map((l) => l.trim())
+        .filter(Boolean);
+      if (fichas[fichaEditandoIdx]) {
+        fichas[fichaEditandoIdx].exercicios = novasLinhas;
+        appState.perfil.treinoTexto = fichas.map((f) => `${f.titulo}: ${f.exercicios.join(", ")}`).join("\n");
+        saveState();
+      }
+      openFichaDetalhe(fichaEditandoIdx);
+    }
+
+    function openCalendarioScreen() {
+      goToScreen("screen-calendario");
+      renderCalendario();
+    }
+
+    function mudarMesCalendario(delta) {
+      appState.calendarMonth.month += delta;
+      if (appState.calendarMonth.month > 11) {
+        appState.calendarMonth.month = 0;
+        appState.calendarMonth.year++;
+      } else if (appState.calendarMonth.month < 0) {
+        appState.calendarMonth.month = 11;
+        appState.calendarMonth.year--;
+      }
+      renderCalendario();
+    }
+
+    function renderCalendario() {
+      const { year, month } = appState.calendarMonth;
+      const date = new Date(year, month, 1);
+      document.getElementById("cal-mes-titulo").textContent = date.toLocaleDateString("pt-BR", { month: "long", year: "numeric" });
+      const firstDay = date.getDay();
+      const daysInMonth = new Date(year, month + 1, 0).getDate();
+      const grid = document.getElementById("cal-grid");
+      let html = "";
+      for (let i = 0; i < firstDay; i++) {
+        html += `<div class="h-11"></div>`;
+      }
+      for (let d = 1; d <= daysInMonth; d++) {
+        const key = `${year}-${String(month + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+        const rep = appState.relatoriosPorDia[key];
+        let cls = "border-zinc-800 bg-zinc-900/70 text-zinc-300";
+        if (rep && rep.treinos && rep.treinos.length) {
+          const hasM = rep.treinos.some((t) => t.tipo === "musculacao");
+          const hasC = rep.treinos.some((t) => t.tipo === "cardio");
+          if (hasM && hasC) cls = "cal-day-both text-white font-bold";
+          else if (hasM) cls = "cal-day-musc text-white font-bold";
+          else if (hasC) cls = "cal-day-cardio text-white font-bold";
+        }
+        html += `<div class="h-11 rounded-xl border ${cls} flex items-center justify-center text-xs">${d}</div>`;
+      }
+      grid.innerHTML = html;
+    }
+
+    function openRelatoriosScreen() {
+      goToScreen("screen-relatorios");
+      renderRelatoriosCalendario();
+      const box = document.getElementById("relatorios-lista-dias");
+      const keys = Object.keys(appState.relatoriosPorDia || {}).sort().reverse();
+      if (!keys.length) {
+        box.innerHTML = `<div class="rounded-2xl border border-zinc-800 bg-zinc-900/70 p-6 text-center text-sm text-zinc-400">Nenhum relatório criado</div>`;
+        return;
+      }
+
+      const todayKey = getTodayKey();
+      const [ty, tm, td] = todayKey.split("-").map(Number);
+      const todayDate = new Date(ty, tm - 1, td);
+      const diasSemana = ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"];
+
+      box.innerHTML = keys
+        .map((k) => {
+          const r = appState.relatoriosPorDia[k];
+          const [y, m, d] = k.split("-").map(Number);
+          const dt = new Date(y, m - 1, d);
+          const diaNome = diasSemana[dt.getDay()];
+          const dataBR = `${String(d).padStart(2, "0")}/${String(m).padStart(2, "0")}/${y}`;
+          const diffDays = Math.round((todayDate - dt) / (1000 * 60 * 60 * 24));
+          const tempoTexto = diffDays === 0 ? "hoje" : diffDays === 1 ? "há 1 dia" : `há ${diffDays} dias`;
+          const titulo = `${diaNome} - ${dataBR} - ${tempoTexto}`;
+          const isHoje = k === todayKey;
+          const cardCls = isHoje
+            ? "border-emerald-500/60 bg-emerald-950/40 hover:bg-emerald-900/50"
+            : "border-zinc-800 bg-zinc-900 hover:bg-zinc-800";
+          const titleCls = isHoje ? "text-emerald-300" : "text-white";
+
+          return `
+          <button type="button" onclick="openRelatorioDetalhe('${k}', '${titulo}')" class="w-full rounded-2xl border ${cardCls} p-4 space-y-1 text-left transition cursor-pointer">
+            <div class="flex justify-between items-center gap-2">
+              <span class="text-sm font-bold ${titleCls}">${titulo}</span>
+              <span class="text-xs text-zinc-400 shrink-0">${r.treinos?.length || 0} treino(s)</span>
+            </div>
+            <div class="text-xs text-zinc-400">Gastas: ${r.gastasKcal || 0} kcal • Consumidas: ${r.consumidasKcal || 0} kcal</div>
+          </button>`;
+        })
+        .join("");
+    }
+
+    function mudarMesRelatorios(delta) {
+      mudarMesCalendario(delta);
+      renderRelatoriosCalendario();
+    }
+
+    function renderRelatoriosCalendario() {
+      const { year, month } = appState.calendarMonth;
+      const date = new Date(year, month, 1);
+      const tituloEl = document.getElementById("rel-cal-mes-titulo");
+      const grid = document.getElementById("rel-cal-grid");
+      if (!tituloEl || !grid) return;
+
+      tituloEl.textContent = date.toLocaleDateString("pt-BR", { month: "long", year: "numeric" });
+      const firstDay = date.getDay();
+      const daysInMonth = new Date(year, month + 1, 0).getDate();
+      const todayKey = getTodayKey();
+
+      let html = "";
+      for (let i = 0; i < firstDay; i++) {
+        html += `<div class="h-8"></div>`;
+      }
+      for (let d = 1; d <= daysInMonth; d++) {
+        const key = `${year}-${String(month + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+        const hasRep = Boolean(appState.relatoriosPorDia[key]);
+        const isHoje = key === todayKey;
+        let cls = "border-zinc-800/70 bg-zinc-950/60 text-zinc-500";
+        if (isHoje) cls = "border-emerald-400 bg-emerald-500/25 text-emerald-300 font-bold";
+        else if (hasRep) cls = "border-zinc-600 bg-zinc-800 text-white font-semibold";
+        html += `<div class="h-8 rounded-lg border ${cls} flex items-center justify-center text-[11px]">${d}</div>`;
+      }
+      grid.innerHTML = html;
+    }
+
+    function openRelatorioDetalhe(dateKey, titulo) {
+      const titleEl = document.getElementById("rel-detalhe-titulo");
+      if (titleEl) titleEl.textContent = titulo || dateKey;
+
+      const container = document.getElementById("rel-detalhe-conteudo");
+      if (container) {
+        const rep = appState.relatoriosPorDia[dateKey] || {
+          dateKey,
+          consumidasKcal: 0,
+          gastasKcal: 0,
+          proteinasG: 0,
+          treinos: []
+        };
+
+        const treinos = Array.isArray(rep.treinos) ? rep.treinos : [];
+        const muscTreinos = treinos.filter((t) => t.tipo === "musculacao");
+        const cardioTreinos = treinos.filter((t) => t.tipo === "cardio");
+
+        const muscKcal = muscTreinos.reduce((acc, t) => acc + (Number(t.kcal) || 0), 0);
+        const cardioKcal = cardioTreinos.reduce((acc, t) => acc + (Number(t.kcal) || 0), 0);
+        const totalGastasKcal = muscKcal + cardioKcal || Number(rep.gastasKcal) || 0;
+        const totalConsumidasKcal = Number(rep.consumidasKcal) || 0;
+
+        let muscHtml = "";
+        if (muscTreinos.length > 0) {
+          const listaMusc = muscTreinos
+            .map(
+              (t) => `
+              <div class="flex items-center justify-between text-xs text-blue-100/90 pt-1.5 border-t border-blue-500/25 first:border-t-0 first:pt-0">
+                <span class="font-semibold">${t.nome || "Musculação"}</span>
+                <span>${t.duracaoMin || 0} min • ~${Math.round(Number(t.kcal) || 0)} kcal</span>
+              </div>`
+            )
+            .join("");
+
+          muscHtml = `
+            <div class="rounded-2xl border border-blue-500/60 bg-blue-950/45 p-4 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-extrabold text-blue-300">🏋️ Musculação</span>
+                <span class="rounded-full bg-blue-500/20 px-2.5 py-0.5 text-[11px] font-bold text-blue-200">${Math.round(muscKcal)} kcal</span>
+              </div>
+              <div class="space-y-1.5">${listaMusc}</div>
+            </div>`;
+        } else {
+          muscHtml = `
+            <div class="rounded-2xl border border-zinc-800 bg-zinc-900 p-4 space-y-1">
+              <div class="text-sm font-bold text-zinc-400">🏋️ Musculação</div>
+              <p class="text-xs font-semibold text-red-400">Não fez musculação</p>
+            </div>`;
+        }
+
+        let cardioHtml = "";
+        if (cardioTreinos.length > 0) {
+          const listaCardio = cardioTreinos
+            .map(
+              (t) => `
+              <div class="flex items-center justify-between text-xs text-pink-100/90 pt-1.5 border-t border-pink-500/25 first:border-t-0 first:pt-0">
+                <span class="font-semibold">${t.nome || "Cardio / Esporte"}</span>
+                <span>${t.duracaoMin || 0} min • ~${Math.round(Number(t.kcal) || 0)} kcal</span>
+              </div>`
+            )
+            .join("");
+
+          cardioHtml = `
+            <div class="rounded-2xl border border-pink-500/60 bg-pink-950/45 p-4 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-extrabold text-pink-300">🏃 Cardio / Esporte</span>
+                <span class="rounded-full bg-pink-500/20 px-2.5 py-0.5 text-[11px] font-bold text-pink-200">${Math.round(cardioKcal)} kcal</span>
+              </div>
+              <div class="space-y-1.5">${listaCardio}</div>
+            </div>`;
+        } else {
+          cardioHtml = `
+            <div class="rounded-2xl border border-zinc-800 bg-zinc-900 p-4 space-y-1">
+              <div class="text-sm font-bold text-zinc-400">🏃 Cardio / Esporte</div>
+              <p class="text-xs font-semibold text-red-400">Não fez cardio</p>
+            </div>`;
+        }
+
+        const gastasHtml = `
+          <div class="rounded-2xl border border-amber-500/40 bg-amber-950/25 p-4 flex items-center justify-between">
+            <div>
+              <div class="text-xs font-semibold text-amber-300">🔥 Calorias gastas neste dia</div>
+              <div class="text-[11px] text-zinc-400 mt-0.5">Soma de musculação + cardio</div>
+            </div>
+            <div class="text-2xl font-extrabold text-white">${Math.round(totalGastasKcal)} <span class="text-xs font-semibold text-zinc-400">kcal</span></div>
+          </div>`;
+
+        const alimentacaoHtml = `
+          <div class="rounded-2xl border border-emerald-500/40 bg-emerald-950/25 p-4 flex items-center justify-between">
+            <div>
+              <div class="text-xs font-semibold text-emerald-300">🍽️ Alimentação</div>
+              <div class="text-[11px] text-zinc-400 mt-0.5">Calorias consumidas neste dia</div>
+            </div>
+            <div class="text-2xl font-extrabold text-white">${Math.round(totalConsumidasKcal)} <span class="text-xs font-semibold text-zinc-400">kcal</span></div>
+          </div>`;
+
+        container.innerHTML = muscHtml + cardioHtml + gastasHtml + alimentacaoHtml + `<div class="rounded-2xl border border-zinc-800 p-4 text-xs text-zinc-300">${NUTRI.map(([c,n,u]) => `${n}: ${Math.round(rep[c] || 0)} ${u}`).join("<br>")}<br>Água: ${((rep.aguaMl || 0) / 1000).toFixed(2).replace(".", ",")} L</div>`;
+      }
+
+      goToScreen("screen-relatorio-detalhe");
+      renderRegistros(dateKey, titulo);
+    }
+
+    // calorias 30 + proteína 25 + água 20 + treino 25
+    function calcularScore(key) {
+      const r = appState.relatoriosPorDia[key];
+      if (!r) return 0;
+      const p = appState.perfil;
+      const parte = (v, meta) => Math.min(1, (v || 0) / meta);
+      const desvio = Math.abs((r.consumidasKcal || 0) / (p.metaKcal || 2600) - 1);
+      const kcal = 30 * Math.max(0, Math.min(1, (0.5 - desvio) / 0.4));
+      let treino = r.treinos?.length ? 25 : 0;
+      if (!treino && Number(p.frequencia) > 0) {
+        const [y, m, d] = key.split("-").map(Number);
+        let feitos = 0;
+        for (let i = 1; i <= 6; i++) if (appState.relatoriosPorDia[getTodayKey(new Date(y, m - 1, d - i))]?.treinos?.length) feitos++;
+        if (feitos >= Number(p.frequencia)) treino = 25; // descanso planejado
+      }
+      return Math.round(kcal + 25 * parte(r.proteinasG, p.metaProteinaG || 140) + 20 * parte(r.aguaMl, (p.metaAguaL || 2.5) * 1000) + treino);
+    }
+
+    function openMeusDadosScreen() {
+      goToScreen("screen-meus-dados");
+      atualizarIdadeAutomatica();
+      const p = appState.perfil || {};
+      const peso = pesoAtual();
+      renderPeso();
+      const alt = Number(p.alturaCm) || 178;
+      const bf = Number(p.bfPercent) || 15;
+      const idade = Number(p.idade) || 18;
+      const imc = peso / ((alt / 100) * (alt / 100));
+      const gorduraKg = peso * (bf / 100);
+      const massaMagraKg = peso - gorduraKg;
+      const tmb = Math.round(
+        p.sexo === "Feminino"
+          ? 10 * peso + 6.25 * alt - 5 * idade - 161
+          : 10 * peso + 6.25 * alt - 5 * idade + 5
+      );
+
+      const hoje = appState.diaAtivo?.dateKey || getTodayKey(new Date(Date.now() - 2 * 3600000));
+      const dias = Object.keys(appState.relatoriosPorDia || {}).filter((k) => k <= hoje).sort().slice(-10);
+      const scoreDiario = calcularScore(hoje);
+      const scoreTotal = dias.length ? Math.round(dias.reduce((t, k) => t + calcularScore(k), 0) / dias.length) : 0;
+      const nivel = (n) => n >= 90 ? "Excelente" : n >= 70 ? "Muito bom" : n >= 40 ? "No caminho" : "Começando";
+      const n1 = (v) => v.toFixed(1).replace(".", ",");
+
+      const cor = {
+        verde: "border-emerald-500/40 bg-emerald-950/40 text-emerald-300", azul: "border-sky-500/40 bg-sky-950/40 text-sky-300",
+        laranja: "border-orange-500/40 bg-orange-950/40 text-orange-300", vermelho: "border-rose-500/40 bg-rose-950/40 text-rose-300",
+        ciano: "border-cyan-500/40 bg-cyan-950/40 text-cyan-300", amarelo: "border-amber-500/40 bg-amber-950/40 text-amber-300",
+        roxo: "border-purple-500/40 bg-purple-950/40 text-purple-300", rosa: "border-pink-500/40 bg-pink-950/40 text-pink-300"
+      };
+      // ordem = importância
+      const cards = [
+        ["⭐ Score do dia", `${scoreDiario}/100`, "verde", `${nivel(scoreDiario)}. Mostra o quanto você cumpriu hoje das metas de calorias, proteína, água e treino. Muda conforme você registra.`],
+        ["🏆 Score total (10 dias)", `${scoreTotal}/100`, "azul", `${nivel(scoreTotal)}. Média dos seus últimos 10 dias com registro. Mostra a sua constância.`],
+        ["🔥 Meta calórica", `${p.metaKcal || 2600} kcal`, "laranja"],
+        ["🍗 Meta de proteína", `${p.metaProteinaG || 140} g`, "vermelho"],
+        ["💧 Meta de água", `${n1(Number(p.metaAguaL) || 2.5)} L`, "ciano"],
+        ["📆 Frequência semanal", `${p.frequencia || 0} dias`, "roxo"],
+        ["⚖️ Peso atual", `${n1(peso)} kg`, "amarelo"],
+        ["📊 Gordura (BF)", `${n1(bf)}%`, "rosa"],
+        ["⚡ TMB estimada", `${tmb} kcal`, "laranja"],
+        ["IMC estimado", `${n1(imc)} kg/m²`, "verde"],
+        ["💪 Massa magra est.", `${n1(massaMagraKg)} kg`, "azul"],
+        ["Gordura estimada", `${n1(gorduraKg)} kg`, "rosa"],
+        ["📏 Altura", `${alt} cm`, "ciano"],
+        ["🎂 Idade", `${n1(idade)} anos`, "roxo"]
+      ];
+
+      document.getElementById("meus-dados-grid").innerHTML = cards
+        .map(([label, val, c, legenda]) => `<div class="rounded-2xl border ${cor[c]} p-4 ${legenda ? "col-span-2" : ""}"><div class="text-xs text-zinc-300">${label}</div><div class="${legenda ? "text-3xl" : "text-lg"} font-extrabold mt-1">${val}</div>${legenda ? `<p class="mt-2 text-[11px] leading-relaxed text-zinc-400">${legenda}</p>` : ""}</div>`)
+        .join("");
+    }
+
+
+    const NUTRI = [["consumidasKcal","Calorias","kcal"],["proteinasG","Proteínas","g"],["gordurasG","Gorduras","g"],["carboidratosG","Carboidratos","g"],["sodioMg","Sódio","mg"],["acucaresG","Açúcares","g"]];
+    // nome, padrão, porção (g), por 100 g: kcal, prot, gord, carb, sódio(mg), açúcar. Valores aproximados.
+    const ALIMENTOS = [
+      ["Arroz","arroz",150,128,2.5,.2,28,1,0],["Feijão","feijao",100,76,4.8,.5,14,2,.3],
+      ["Frango","frango",120,159,32,2.5,0,50,0],["Carne bovina","carne|bife|patinho",120,219,36,7,0,60,0],
+      ["Ovo","ovos?",50,146,13,9.5,.6,146,.6],["Pão francês","pao|paes",50,300,8,3,59,648,2],
+      ["Banana","bananas?",90,92,1.4,.1,24,0,14],["Maçã","macas?",130,56,.3,0,15,0,11],
+      ["Leite","leite",200,61,3.2,3.3,4.7,50,4.7],["Whey","whey",30,400,80,6,8,200,4],
+      ["Aveia","aveia",30,394,14,8.5,67,5,1],["Macarrão","macarrao",150,157,5.8,.9,31,1,.6],
+      ["Batata-doce","batata doce",150,77,.6,.1,18,3,5],["Queijo","queijo",30,330,23,25,3,600,0],
+      ["Refrigerante","refrigerante|refri|coca",350,42,0,0,10.5,5,10.5]
+    ];
+    const MEDIDAS = { kg:1000, g:1, gramas:1, ml:1, l:1000, litro:1000, litros:1000, copo:200, copos:200, garrafa:500, garrafas:500, colher:25, colheres:25, concha:100, conchas:100, fatia:30, fatias:30, scoop:30, scoops:30 };
+    const NUMEROS = { um:1, uma:1, dois:2, duas:2, tres:3, quatro:4, meio:.5, meia:.5 };
+
+    function interpretarComida(texto) {
+      const r = { itens: [], ignorados: [], aguaMl: 0 };
+      NUTRI.forEach(([c]) => (r[c] = 0));
+      const limpo = texto.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/-/g, " ");
+      for (const parte of limpo.split(/,(?!\d)|;|\+|\.(?!\d)|\s+e\s+|\s+com\s+/)) {
+        if (!parte.trim()) continue;
+        const q = parte.match(/(\d+(?:[.,]\d+)?|\b(?:um|uma|dois|duas|tres|quatro|meio|meia)\b)\s*([a-z]+)?/);
+        const n = q ? (NUMEROS[q[1]] ?? Number(q[1].replace(",", "."))) : 1;
+        const med = q && MEDIDAS[q[2]];
+        const negado = /\bnao\b|\bsem\b/.test(parte);
+        if (!negado && /\bagua\b/.test(parte) && !/coco/.test(parte)) {
+          r.aguaMl += n * (med || 200); continue;
+        }
+        const a = !negado && ALIMENTOS.find((x) => new RegExp(`\\b(${x[1]})\\b`).test(parte));
+        if (!a) { r.ignorados.push(parte.trim()); continue; }
+        // número alto sem medida = gramas; número baixo = porções
+        const g = med ? n * med : n > 20 ? n : n * a[2];
+        NUTRI.forEach(([c], i) => (r[c] += (a[i + 3] * g) / 100));
+        r.itens.push(`${a[0]} (${Math.round(g)} g)`);
+      }
+      return r;
+    }
+
+    function fimDoDia(agora) {
+      const f = new Date(agora);
+      f.setHours(2, 0, 0, 0);
+      if (f <= agora) f.setDate(f.getDate() + 1);
+      return f.getTime();
+    }
+    function checarDia() {
+      const d = appState.diaAtivo;
+      if (!d) return;
+      if (!d.endsAt) { const [y, m, dia] = d.dateKey.split("-").map(Number); d.endsAt = new Date(y, m - 1, dia + 1, 2).getTime(); }
+      const falta = d.endsAt - Date.now();
+      if (falta <= 0) {
+        appState.diaAtivo = null; saveState(); refreshHomeUI();
+        document.getElementById("home-gfit-warning").classList.add("hidden");
+        return;
+      }
+      const h = Math.floor(falta / 3600000), m = Math.floor(falta / 60000) % 60, seg = Math.floor(falta / 1000) % 60;
+      document.getElementById("home-dia-texto").textContent = `Encerra às 02:00 · faltam ${h}h ${String(m).padStart(2, "0")}min ${String(seg).padStart(2, "0")}s`;
+    }
+
+    function atualizarTimer() {
+      if (!appState.treinoAtivo) return;
+      timerSeconds = Math.floor((Date.now() - appState.treinoAtivo.inicio) / 1000);
+      document.getElementById("treino-ativo-timer").textContent = `${String(Math.floor(timerSeconds / 60)).padStart(2, "0")}:${String(timerSeconds % 60).padStart(2, "0")}`;
+    }
+    function ligarCronometro() { clearInterval(timerInterval); atualizarTimer(); timerInterval = setInterval(atualizarTimer, 1000); }
+
+    function relatorioHoje() {
+      const key = appState.diaAtivo?.dateKey || getTodayKey(new Date(Date.now() - 2 * 3600000));
+      return (appState.relatoriosPorDia[key] ||= { dateKey: key, consumidasKcal: 0, gastasKcal: 0, proteinasG: 0, treinos: [] });
+    }
+
+    function openAlimentacao() {
+      checarDia();
+      const key = appState.diaAtivo?.dateKey || getTodayKey(new Date(Date.now() - 2 * 3600000));
+      const r = appState.relatoriosPorDia[key] || {}, p = appState.perfil;
+      const kcal = p.metaKcal || 2600;
+      // gordura 25% das kcal; carboidrato = restante; sódio e açúcar = limites da OMS
+      const gord = Math.round((kcal * .25) / 9), prot = p.metaProteinaG || 140;
+      const metas = [kcal, prot, gord, Math.round((kcal - prot * 4 - gord * 9) / 4), 2000, Math.round((kcal * .1) / 4)];
+      document.getElementById("food-grid").innerHTML = NUTRI.map(([c, n, u], i) => `<div class="rounded-2xl border border-zinc-800 bg-zinc-900 p-4"><div class="text-xs text-zinc-400">${n}</div><div class="text-xl font-extrabold">${Math.round(r[c] || 0)} <span class="text-xs">${u}</span></div><div class="text-[11px] text-zinc-500">${i > 3 ? "limite" : "meta"} ${metas[i]} ${u}</div></div>`).join("");
+      const l = (v) => v.toFixed(2).replace(".", ",");
+      document.getElementById("food-agua").innerHTML = `<div class="text-2xl font-extrabold">💧 ${l((r.aguaMl || 0) / 1000)} L</div><div class="text-xs text-zinc-400">meta ${l(p.metaAguaL || 2.5)} L</div>`;
+      mostrarIA();
+      renderFavoritas();
+      goToScreen("screen-alimentacao");
+    }
+
+    function bolha(texto, minha) {
+      const box = document.getElementById("food-msgs"), d = document.createElement("div");
+      d.className = `w-fit max-w-[85%] whitespace-pre-line rounded-2xl px-3 py-2 text-sm ${minha ? "ml-auto bg-emerald-800" : "bg-zinc-800"}`;
+      d.textContent = texto; box.appendChild(d); box.scrollTop = box.scrollHeight;
+    }
+    function renderChat() {
+      document.getElementById("food-msgs").innerHTML = "";
+      bolha("O que você comeu ou bebeu?");
+      (relatorioHoje().chat || []).forEach((m) => bolha(m.t, m.eu));
+    }
+    function openFoodChat() {
+      if (!exigirGemini()) return;
+      checarDia();
+      if (!appState.diaAtivo) return showModal("Dia não iniciado", "Inicie um novo dia na tela inicial para registrar a alimentação.");
+      mostrarIA();
+      goToScreen("screen-food-chat");
+      renderChat();
+    }
+    const MODELO_GEMINI = "gemini-3.5-flash-lite", CHAVE_GEMINI = "carp_gemini_key";
+    const CAMPOS = [...NUTRI.map((n) => n[0]), "aguaMl"];
+    let pendente = "", ocupado = false;
+
+    function lerChave() { try { return localStorage.getItem(CHAVE_GEMINI) || ""; } catch (e) { return ""; } }
+    async function salvarChave(id = "gemini-key") {
+      const inp = document.getElementById(id);
+      // tira espaços, quebras de linha, aspas e caracteres invisíveis da colagem
+      const v = inp.value.replace(/[^A-Za-z0-9._\-]/g, "");
+      if (!v) return showModal("Campo vazio", "Cole sua chave antes de tocar em Aplicar.");
+      const falhou = (motivo) => showModal("❌ Não funcionou", motivo);
+      try {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODELO_GEMINI}`, { headers: { "x-goog-api-key": v } });
+        if (!res.ok) {
+          const detalhe = (await res.json().catch(() => null))?.error?.message || "sem detalhes";
+          return falhou(`Erro ${res.status}. Resposta do Google: ${detalhe}`);
+        }
+      } catch (e) { return falhou(`O pedido não chegou ao Google (${e.message}).`); }
+      try { localStorage.setItem(CHAVE_GEMINI, v); } catch (e) { return falhou("O aparelho não permitiu salvar a chave."); }
+      inp.value = ""; mostrarIA();
+      showModal("✅ Gemini instalado", "Agora é só abrir “Registrar alimentação” e contar o que comeu.");
+    }
+    function removerChave() {
+      try { localStorage.removeItem(CHAVE_GEMINI); } catch (e) {}
+      mostrarIA(); showModal("Chave removida", "O chat volta a usar a IA local de teste.");
+    }
+    function mostrarIA() {
+      const tem = !!lerChave();
+      atualizarTravasIA();
+      document.getElementById("gemini-status").textContent = tem ? "· salva neste aparelho" : "· não configurada";
+      document.getElementById("ia-nome").textContent = tem ? "Gemini interpreta, o app salva" : "IA local de teste";
+    }
+
+    async function chamarGemini(instrucao, parts) {
+      const controle = new AbortController(), limite = setTimeout(() => controle.abort(), 45000);
+      try {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODELO_GEMINI}:generateContent`, {
+          method: "POST", signal: controle.signal,
+          headers: { "Content-Type": "application/json", "x-goog-api-key": lerChave() },
+          body: JSON.stringify({ systemInstruction: { parts: [{ text: instrucao }] }, contents: [{ parts }], generationConfig: { responseMimeType: "application/json" } })
+        });
+        if (!res.ok) throw new Error(res.status === 429 ? "Cota do Gemini esgotada por agora. Tente mais tarde." : [400, 401, 403].includes(res.status) ? `O Gemini recusou o pedido (erro ${res.status}). Confira a chave.` : `Erro ${res.status} no Gemini.`);
+        return JSON.parse((await res.json()).candidates[0].content.parts.map((p) => p.text || "").join(""));
+      } finally { clearTimeout(limite); }
+    }
+    const erroGemini = (e) => `${e.message.includes("Gemini") ? e.message : "Não consegui falar com o Gemini. Confira a internet e tente de novo."} Nada foi salvo.`;
+    function botoesConfirmar(destino, salvar, cancelar) {
+      const box = document.createElement("div");
+      box.className = "flex gap-2 mt-2";
+      [["Salvar", "bg-emerald-600", salvar], ["Cancelar", "bg-zinc-700", cancelar]].forEach(([t, cor, acao]) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.textContent = t; b.className = `rounded-xl px-5 py-2 text-sm font-bold text-white ${cor}`;
+        b.onclick = () => { box.remove(); acao(); };
+        box.appendChild(b);
+      });
+      destino.appendChild(box);
+    }
+
+    async function interpretar(texto) {
+      const chave = lerChave();
+      if (!chave) return interpretarComida(texto);
+      const instrucao = `Você interpreta relatos de comida e bebida em português do Brasil. Responda só JSON: {"itens":[{"nome":"","quantidade":"","consumidasKcal":0,"proteinasG":0,"gordurasG":0,"carboidratosG":0,"sodioMg":0,"acucaresG":0,"aguaMl":0}],"pergunta":""}. Valores estimados para a quantidade TOTAL consumida de cada item. aguaMl só para água pura; suco e outras bebidas ficam com 0. Não inclua o que a pessoa disse que não consumiu. Inclua também a chave "titulo" com um nome curto para a refeição. Use "pergunta" só se faltar um dado que mude muito o resultado; nesse caso deixe itens vazio. Se não houver comida nem bebida, itens vazio.`;
+      const dados = await chamarGemini(instrucao, [{ text: texto }]);
+        // IA local: confere os números e soma
+        const x = { itens: [], ignorados: [], pergunta: String(dados.pergunta || "") };
+        CAMPOS.forEach((c) => (x[c] = 0));
+        for (const it of dados.itens || []) {
+          CAMPOS.forEach((c) => { const v = Number(it[c]); if (Number.isFinite(v) && v > 0) x[c] += Math.min(v, 20000); });
+          x.itens.push(`${it.nome} (${it.quantidade})`);
+        }
+        x.titulo = String(dados.titulo || x.itens[0] || "Refeição");
+      return x;
+    }
+
+    function resumo(x) {
+      return `${x.itens.join("\n")}\n≈ ${Math.round(x.consumidasKcal)} kcal · P ${Math.round(x.proteinasG)} g · G ${Math.round(x.gordurasG)} g · C ${Math.round(x.carboidratosG)} g\nAçúcar ${Math.round(x.acucaresG)} g · Sódio ${Math.round(x.sodioMg)} mg` + (x.aguaMl ? `\nÁgua: ${Math.round(x.aguaMl)} ml` : "");
+    }
+    async function enviarComida() {
+      checarDia();
+      if (!appState.diaAtivo) return openAlimentacao();
+      const inp = document.getElementById("food-input"), novo = inp.value.trim();
+      if (!novo || ocupado || !exigirGemini()) return;
+      ocupado = true; inp.value = "";
+      document.getElementById("confirmar-box")?.remove();
+      const texto = pendente ? `${pendente}. ${novo}` : novo;
+      bolha(novo, true); bolha("Interpretando…");
+      const espera = document.getElementById("food-msgs").lastChild;
+      try {
+        const x = await interpretar(texto);
+        espera.remove();
+        if (x.pergunta) { pendente = texto; bolha(x.pergunta); }
+        else if (!x.itens.length && !x.aguaMl) { pendente = ""; bolha(`Não reconheci comida ou bebida. Nada foi salvo.`); }
+        else {
+          pendente = "";
+          bolha(resumo(x) + (x.ignorados.length ? `\nNão reconheci: ${x.ignorados.join(", ")}` : ""));
+          pedirConfirmacao(x, texto);
+        }
+      } catch (e) {
+        espera.remove(); inp.value = novo;
+        bolha(`${e.message.includes("Gemini") ? e.message : "Não consegui falar com o Gemini. Confira a internet e tente de novo."} Nada foi salvo.`);
+      }
+      ocupado = false;
+    }
+    function pedirConfirmacao(x, texto) {
+      const box = document.createElement("div"), chat = document.getElementById("food-msgs");
+      box.id = "confirmar-box"; box.className = "flex flex-wrap gap-2";
+      [["Salvar", "bg-emerald-600"], ["⭐ Salvar e guardar", "bg-amber-600"], ["Cancelar", "bg-zinc-700"]].forEach(([rotulo, cor]) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.textContent = rotulo; b.className = `rounded-xl px-5 py-2 text-sm font-bold ${cor}`;
+        b.onclick = () => {
+          box.remove();
+          if (rotulo === "Cancelar") return bolha("Descartado.");
+          checarDia();
+          if (!appState.diaAtivo) return bolha("O dia já encerrou. Nada foi salvo.");
+          const r = relatorioHoje(), u = Object.fromEntries(CAMPOS.map((c) => [c, x[c]]));
+          u.texto = texto;
+          if (rotulo.startsWith("⭐")) (appState.favoritas ||= []).push({ nome: x.titulo, itens: x.itens, valores: { ...u } });
+          somarRefeicao(r, u, 1);
+          (r.refeicoes ||= []).push(u);
+          (r.chat ||= []).push({ eu: true, t: texto }, { t: `Registrado ✓\n${resumo(x)}` });
+          saveState(); bolha("Registrado ✓");
+        };
+        box.appendChild(b);
+      });
+      chat.appendChild(box); chat.scrollTop = chat.scrollHeight;
+    }
+
+    function desfazerRefeicao() {
+      const r = relatorioHoje(), u = r.refeicoes?.pop();
+      if (!u) return;
+      somarRefeicao(r, u, -1);
+      (r.chat ||= []).push({ t: "Último registro desfeito." });
+      saveState(); renderChat();
+    }
+
+
+    const esc = (t) => String(t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+    const num = (v) => Number(String(v).replace(",", ".")) || 0;
+    const CAMPO = "w-full rounded-xl border border-zinc-700 bg-zinc-900 px-3 py-2 text-white";
+
+    function pesoAtual() { return appState.pesos?.at(-1)?.kg || Number(appState.perfil?.pesoInicial) || 75; }
+    function salvarPeso() {
+      const kg = num(document.getElementById("peso-novo").value);
+      if (kg < 30 || kg > 300) return showModal("Peso inválido", "Digite um peso em kg, como 72,5.");
+      const d = getTodayKey();
+      appState.pesos = [...(appState.pesos || [{ d: "Início", kg: pesoAtual() }]).filter((x) => x.d !== d), { d, kg }];
+      saveState(); openMeusDadosScreen();
+    }
+    function renderPeso() {
+      const lista = (appState.pesos || [{ d: "Início", kg: pesoAtual() }]).slice(-20);
+      const v = lista.map((x) => x.kg), min = Math.min(...v), faixa = Math.max(...v) - min || 1;
+      const pts = v.map((k, i) => [10 + (v.length > 1 ? (i * 280) / (v.length - 1) : 140), 70 - ((k - min) / faixa) * 60]);
+      const data = (d) => d.includes("-") ? d.split("-").reverse().slice(0, 2).join("/") : d;
+      document.getElementById("peso-box").innerHTML = `<div class="text-sm font-bold text-white">📈 Evolução do peso</div>
+        <svg viewBox="0 0 300 80" class="w-full"><polyline points="${pts.join(" ")}" fill="none" stroke="#f59e0b" stroke-width="2"/>${pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="#fbbf24"/>`).join("")}</svg>
+        <div class="flex justify-between text-[11px] text-zinc-400"><span>${data(lista[0].d)}: ${lista[0].kg} kg</span><span>${data(lista.at(-1).d)}: ${lista.at(-1).kg} kg</span></div>
+        <div class="flex gap-2"><input id="peso-novo" inputmode="decimal" placeholder="Peso de hoje (kg)" class="${CAMPO}" /><button type="button" onclick="salvarPeso()" class="rounded-xl bg-amber-500 px-4 text-xs font-bold text-zinc-950">Salvar</button></div>`;
+    }
+
+    function somarRefeicao(r, u, sinal) {
+      Object.keys(u).filter((c) => typeof u[c] === "number").forEach((c) => (r[c] = Math.max(0, (r[c] || 0) + sinal * u[c])));
+    }
+    function addAgua(ml) {
+      checarDia();
+      if (!appState.diaAtivo) return showModal("Dia não iniciado", "Inicie um novo dia na tela inicial para registrar.");
+      const r = relatorioHoje(), u = { aguaMl: ml, texto: `${ml} ml de água` };
+      somarRefeicao(r, u, 1);
+      (r.refeicoes ||= []).push(u);
+      saveState(); openAlimentacao();
+    }
+
+    const chaveEx = (ex) => ex.toLowerCase().replace(/\d+\s*x\s*\d+.*$/, "").trim() || ex.toLowerCase();
+    function exerciciosAtivos() {
+      const f = parseFichasFromTexto(appState.perfil.treinoTexto);
+      return (f[appState.treinoAtivo.idx] || f[0]).exercicios;
+    }
+    function renderExercicios() {
+      document.getElementById("treino-ativo-exercicios").innerHTML = exerciciosAtivos().map((ex, i) => {
+        const x = appState.treinoAtivo.series?.[i] || {}, ultima = appState.cargas?.[chaveEx(ex)];
+        const total = Number(ex.match(/(\d+)\s*x/i)?.[1]) || 3;
+        return `<div class="rounded-xl border border-zinc-800 bg-zinc-950/80 p-3 space-y-2"><div class="text-sm text-zinc-200">${ex}</div>
+          <div class="text-[11px] text-zinc-500">${ultima ? `Última carga: ${ultima} kg` : "Sem carga anterior"}</div>
+          <div class="flex gap-2"><input inputmode="decimal" placeholder="Carga (kg)" value="${esc(x.kg)}" oninput="anotarCarga(${i}, this.value)" class="${CAMPO}" />
+          <button type="button" onclick="marcarSerie(${i}, ${total})" class="shrink-0 rounded-xl px-3 text-xs font-bold ${x.feitas >= total ? "bg-emerald-600" : "bg-zinc-800"}">Séries ${x.feitas || 0}/${total}</button></div></div>`;
+      }).join("");
+    }
+    function serieAtual(i) { return ((appState.treinoAtivo.series ||= {})[i] ||= {}); }
+    function anotarCarga(i, v) { serieAtual(i).kg = v; saveState(); }
+    function marcarSerie(i, total) {
+      const x = serieAtual(i);
+      x.feitas = ((x.feitas || 0) + 1) % (total + 1);
+      saveState(); renderExercicios();
+    }
+    function guardarCargas() {
+      if (!appState.treinoAtivo) return [];
+      const lista = exerciciosAtivos();
+      return Object.entries(appState.treinoAtivo.series || {}).map(([i, x]) => {
+        const kg = num(x.kg);
+        if (kg) (appState.cargas ||= {})[chaveEx(lista[i])] = kg;
+        return { ex: lista[i], kg, feitas: x.feitas || 0 };
+      });
+    }
+
+    function renderRegistros(key, titulo) {
+      const r = appState.relatoriosPorDia[key];
+      if (!r) return;
+      const linha = (tipo, i, nome, extra) => `<div id="reg-${tipo}-${i}" class="rounded-xl border border-zinc-800 p-3 space-y-2"><div class="text-sm text-white">${esc(nome)}</div><div class="text-[11px] text-zinc-400">${esc(extra)}</div>
+        <div class="flex gap-4 text-xs font-bold"><button type="button" onclick="editarRegistro('${key}','${tipo}',${i},'${esc(titulo)}')" class="text-sky-400">Editar</button><button type="button" onclick="apagarRegistro(this,'${key}','${tipo}',${i},'${esc(titulo)}')" class="text-rose-400">Apagar</button></div></div>`;
+      document.getElementById("rel-detalhe-conteudo").insertAdjacentHTML("beforeend", `<div class="space-y-2 mt-4"><h3 class="text-sm font-bold">Registros do dia</h3>${
+        (r.treinos || []).map((t, i) => linha("t", i, t.nome, `${t.duracaoMin} min · ${t.kcal} kcal${(t.series || []).filter((x) => x.kg).map((x) => ` · ${x.ex}: ${x.kg} kg`).join("")}`)).join("") +
+        (r.refeicoes || []).map((u, i) => linha("r", i, u.texto || "Refeição", `${Math.round(u.consumidasKcal || 0)} kcal · água ${Math.round(u.aguaMl || 0)} ml`)).join("")
+      }</div>`);
+    }
+    function apagarRegistro(btn, key, tipo, i, titulo) {
+      if (btn.textContent === "Apagar") return (btn.textContent = "Confirmar exclusão");
+      const r = appState.relatoriosPorDia[key];
+      if (tipo === "t") r.gastasKcal = Math.max(0, r.gastasKcal - r.treinos.splice(i, 1)[0].kcal);
+      else somarRefeicao(r, r.refeicoes.splice(i, 1)[0], -1);
+      saveState(); openRelatorioDetalhe(key, titulo);
+    }
+    function editarRegistro(key, tipo, i, titulo) {
+      const r = appState.relatoriosPorDia[key], t = r[tipo === "t" ? "treinos" : "refeicoes"][i];
+      const campo = (id, rotulo, v) => `<label class="block text-[11px] text-zinc-400">${rotulo}<input id="${id}" value="${esc(v)}" class="${CAMPO}" /></label>`;
+      document.getElementById(`reg-${tipo}-${i}`).innerHTML = (tipo === "t"
+        ? campo("ed-nome", "Nome", t.nome) + campo("ed-min", "Minutos", t.duracaoMin)
+        : campo("ed-texto", "Escreva de novo o que consumiu", t.texto || "")) +
+        `<button type="button" onclick="salvarRegistro('${key}','${tipo}',${i},'${esc(titulo)}')" class="w-full rounded-xl bg-emerald-600 py-2 text-xs font-bold">Salvar</button>`;
+    }
+    async function salvarRegistro(key, tipo, i, titulo) {
+      const r = appState.relatoriosPorDia[key], v = (id) => document.getElementById(id).value.trim();
+      if (tipo === "t") {
+        const t = r.treinos[i], min = Math.round(num(v("ed-min"))) || t.duracaoMin;
+        const kcal = t.tipo === "musculacao" ? t.kcal : Math.round((t.kcal * min) / (t.duracaoMin || min));
+        r.gastasKcal = Math.max(0, r.gastasKcal - t.kcal + kcal);
+        Object.assign(t, { nome: v("ed-nome") || t.nome, duracaoMin: min, kcal });
+      } else {
+        const texto = v("ed-texto");
+        let x;
+        try { x = await interpretar(texto); } catch (e) { return showModal("Gemini indisponível", "Nada foi alterado. Tente de novo."); }
+        if (x.pergunta) return showModal("Falta um detalhe", esc(x.pergunta));
+        if ((!x.itens.length && !x.aguaMl) || x.ignorados.length) return showModal("Não entendi tudo", "Nada foi alterado. Confira os alimentos e as quantidades.");
+        const u = Object.fromEntries([...NUTRI.map((n) => n[0]), "aguaMl"].map((c) => [c, x[c]]));
+        u.texto = texto;
+        somarRefeicao(r, r.refeicoes[i], -1); somarRefeicao(r, u, 1);
+        r.refeicoes[i] = u;
+      }
+      saveState(); openRelatorioDetalhe(key, titulo);
+    }
+
+
+    function mostrarBackupInfo() {
+      const u = appState.ultimoBackup, dias = u ? Math.floor((Date.now() - u) / 86400000) : null;
+      const el = document.getElementById("backup-info");
+      el.textContent = !u ? "⚠️ Você ainda não fez backup." : dias >= 7 ? `⚠️ Último backup há ${dias} dias. Salve um novo.` : `Último backup: ${new Date(u).toLocaleDateString("pt-BR")}`;
+    }
+    function backupFeito() { appState.ultimoBackup = Date.now(); saveState(); mostrarBackupInfo(); }
+    async function salvarBackup() {
+      // a chave do Gemini fica fora de appState, então não entra no arquivo
+      const conteudo = JSON.stringify({ app: "CARP", versao: 1, dados: { ...appState, ultimoBackup: Date.now() } });
+      const arquivo = new File([conteudo], `carp-backup-${getTodayKey()}.txt`, { type: "text/plain" });
+      if (navigator.canShare?.({ files: [arquivo] })) {
+        try { await navigator.share({ files: [arquivo] }); backupFeito(); }
+        catch (e) { if (e.name !== "AbortError") showModal("Backup não salvo", "O aparelho não permitiu compartilhar o arquivo."); }
+        return;
+      }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(arquivo); a.download = arquivo.name; a.click();
+      backupFeito();
+    }
+    async function restaurarBackup(input) {
+      const arquivo = input.files[0];
+      input.value = "";
+      if (!arquivo) return;
+      try {
+        const b = JSON.parse(await arquivo.text());
+        if (b.app !== "CARP" || !b.dados?.perfil || !b.dados?.relatoriosPorDia) throw new Error();
+        if (appState.configurado !== false && !confirm("Substituir os dados atuais pelos do backup?")) return;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(b.dados));
+        location.reload();
+      } catch (e) { showModal("Não foi possível restaurar", "Escolha um arquivo de backup do CARP. Seus dados atuais não foram alterados."); }
+    }
+
+
+    let fotoPendente = null, textoTreino = "", ocupadoTreino = false;
+    function bolhaTreino(texto, minha) {
+      const box = document.getElementById("treino-msgs"), d = document.createElement("div");
+      d.className = `w-fit max-w-[85%] whitespace-pre-line rounded-2xl px-3 py-2 text-sm ${minha ? "ml-auto bg-purple-800" : "bg-zinc-800"}`;
+      d.textContent = texto; box.appendChild(d); box.scrollTop = box.scrollHeight;
+      return d;
+    }
+    function openTreinoChat() {
+      if (!exigirGemini()) return;
+      fotoPendente = null; textoTreino = "";
+      document.getElementById("treino-msgs").innerHTML = "";
+      bolhaTreino("Me conte seu treino ou o que quer mudar. Você também pode enviar uma foto da ficha.");
+      goToScreen("screen-treino-chat");
+    }
+    function fotoTreino(input) {
+      const arquivo = input.files[0];
+      input.value = "";
+      if (!arquivo) return;
+      const img = new Image();
+      img.onload = () => {
+        const k = Math.min(1, 1600 / Math.max(img.width, img.height)), c = document.createElement("canvas");
+        c.width = img.width * k; c.height = img.height * k;
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        fotoPendente = c.toDataURL("image/jpeg", 0.8).split(",")[1];
+        URL.revokeObjectURL(img.src);
+        enviarTreino();
+      };
+      img.onerror = () => bolhaTreino("Não consegui abrir essa imagem.");
+      img.src = URL.createObjectURL(arquivo);
+    }
+    // IA local: monta as fichas a partir da resposta do Gemini
+    function montarFichas(fichas) {
+      const limpo = (t) => String(t ?? "").replace(/[<>\n;:]/g, " ").replace(/,(?!\d)/g, " ").trim();
+      const cargas = {};
+      const linhas = (fichas || []).map((f, i) => {
+        const ex = (f.exercicios || []).map((e) => {
+          const nome = limpo(e.nome);
+          if (!nome) return "";
+          const serie = Number(e.series) > 0 ? ` ${Math.round(e.series)}x${limpo(e.reps) || "10"}` : "";
+          if (Number(e.cargaKg) > 0) cargas[chaveEx(nome + serie)] = Number(e.cargaKg);
+          return nome + serie;
+        }).filter(Boolean);
+        return ex.length ? `${limpo(f.titulo) || "Treino " + "ABCDEFGH"[i]}: ${ex.join(", ")}` : "";
+      }).filter(Boolean);
+      return { texto: linhas.join("\n"), cargas };
+    }
+    async function enviarTreino() {
+      const inp = document.getElementById("treino-input"), novo = inp.value.trim();
+      if (ocupadoTreino || (!novo && !fotoPendente) || !exigirGemini()) return;
+      ocupadoTreino = true; inp.value = "";
+      textoTreino = [textoTreino, novo].filter(Boolean).join(". ");
+      bolhaTreino(novo || "📷 Foto enviada", true);
+      const espera = bolhaTreino("Interpretando…");
+      try {
+        const parts = [{ text: `Ficha atual:\n${appState.perfil.treinoTexto || "nenhuma"}\n\nPedido: ${textoTreino || "monte a ficha da foto"}` }];
+        if (fotoPendente) parts.push({ inlineData: { mimeType: "image/jpeg", data: fotoPendente } });
+        const d = await chamarGemini(`Você organiza fichas de treino em português, por texto ou foto. Responda só JSON: {"fichas":[{"titulo":"Treino A","exercicios":[{"nome":"","series":0,"reps":"","cargaKg":0}]}],"pergunta":""}. Devolva a ficha COMPLETA atualizada, mantendo o que não foi pedido para mudar. Não invente exercícios nem cargas. Se algo estiver ilegível ou ambíguo, deixe fichas vazio e pergunte.`, parts);
+        espera.remove();
+        const novaFicha = montarFichas(d.fichas);
+        if (!novaFicha.texto) bolhaTreino(d.pergunta || "Não identifiquei um treino. Nada foi salvo.");
+        else {
+          const kg = Object.entries(novaFicha.cargas).map(([n, v]) => `${n}: ${v} kg`).join("\n");
+          const balao = bolhaTreino(novaFicha.texto.replace(/: |, /g, "\n• ").replace(/\n(?=Treino)/g, "\n\n") + (kg ? `\n\nCargas:\n${kg}` : ""));
+          botoesConfirmar(balao, () => {
+            appState.perfil.treinoTexto = novaFicha.texto;
+            appState.cargas = { ...appState.cargas, ...novaFicha.cargas };
+            saveState(); fotoPendente = null; textoTreino = "";
+            bolhaTreino("Treino salvo ✓ Veja em Meus Treinos.");
+          }, () => { fotoPendente = null; textoTreino = ""; bolhaTreino("Descartado."); });
+        }
+      } catch (e) { espera.remove(); inp.value = novo; textoTreino = ""; bolhaTreino(erroGemini(e)); }
+      ocupadoTreino = false;
+    }
+
+    // dias seguidos com qualquer treino; hoje sem treino ainda não quebra a sequência
+    function calcularSequencia(agora = new Date(Date.now() - 2 * 3600000)) {
+      const dias = Object.keys(appState.relatoriosPorDia || {}).filter((k) => appState.relatoriosPorDia[k].treinos?.length).sort();
+      const num = (k) => { const [y, m, d] = k.split("-").map(Number); return Date.UTC(y, m - 1, d) / 86400000; };
+      let seguidos = 0, recorde = 0, antes = null;
+      dias.forEach((k) => { const n = num(k); seguidos = n - antes === 1 ? seguidos + 1 : 1; antes = n; recorde = Math.max(recorde, seguidos); });
+      const hoje = num(appState.diaAtivo?.dateKey || getTodayKey(agora));
+      return { atual: antes !== null && hoje - antes <= 1 ? seguidos : 0, recorde };
+    }
+    function renderSequencia() {
+      const box = document.getElementById("streak-box");
+      if (!box) return;
+      const { atual, recorde } = calcularSequencia();
+      box.innerHTML = `<div class="text-4xl ${atual ? "chama" : "grayscale opacity-40"}">🔥</div><div><div class="text-2xl font-extrabold text-white">${atual} ${atual === 1 ? "dia" : "dias"}</div><div class="text-[11px] text-zinc-400">Sequência de treino · recorde: ${recorde}<br>Musculação, cardio ou esporte contam.</div></div>`;
+    }
+
+    function mostrarNav(tela) {
+      const nav = document.getElementById("nav");
+      const some = /welcome|step|chat|andamento/.test(tela);
+      nav.classList.toggle("hidden", some);
+      document.body.classList.toggle("com-nav", !some);
+      nav.querySelectorAll("button").forEach((b) => b.classList.toggle("ativo", b.dataset.tela === tela));
+    }
+    const diaAtualKey = () => appState.diaAtivo?.dateKey || getTodayKey(new Date(Date.now() - 2 * 3600000));
+    function renderHero() {
+      const el = document.getElementById("hero");
+      if (!el) return;
+      const key = diaAtualKey(), r = appState.relatoriosPorDia[key] || {}, p = appState.perfil;
+      const metas = [["Calorias", r.consumidasKcal, p.metaKcal || 2600, "kcal", "#f97316"], ["Proteína", r.proteinasG, p.metaProteinaG || 140, "g", "#10b981"], ["Água", r.aguaMl, (p.metaAguaL || 2.5) * 1000, "ml", "#38bdf8"]];
+      const aneis = metas.map(([, v, m, , c], i) => {
+        const raio = 52 - i * 13, volta = 2 * Math.PI * raio;
+        return `<circle cx="60" cy="60" r="${raio}" fill="none" stroke="${c}22" stroke-width="10"/><circle class="anel" cx="60" cy="60" r="${raio}" fill="none" stroke="${c}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${volta}" stroke-dashoffset="${volta * (1 - Math.min(1, (v || 0) / m))}" opacity="${v ? 1 : 0}" transform="rotate(-90 60 60)"/>`;
+      }).join("");
+      const falta = metas.map(([n, v, m, u, c]) => `<div class="text-xs"><span style="color:${c}">●</span> ${n}<div class="text-[11px] text-zinc-400">${(v || 0) >= m ? "Meta atingida ✓" : `faltam ${Math.round(m - (v || 0))} ${u}`}</div></div>`).join("");
+      el.innerHTML = `<div class="flex justify-between text-sm font-bold text-white"><span>Score do dia: ${calcularScore(key)}/100</span><span>🔥 ${calcularSequencia().atual}</span></div>
+        <div class="mt-3 flex items-center gap-4"><svg viewBox="0 0 120 120" width="130" height="130">${aneis}</svg><div class="space-y-2 text-white">${falta}</div></div>`;
+    }
+    function festejar(texto) {
+      const cores = ["#3b82f6", "#ec4899", "#10b981", "#a855f7", "#f97316"];
+      for (let i = 0; i < 40; i++) {
+        const c = document.createElement("i");
+        c.className = "confete";
+        c.style.cssText = `left:${Math.random() * 100}vw;background:${cores[i % 5]};animation-delay:${Math.random() * 0.4}s`;
+        document.body.appendChild(c);
+        setTimeout(() => c.remove(), 2200);
+      }
+      const t = document.createElement("div");
+      t.textContent = texto;
+      t.style.cssText = "position:fixed;top:25%;left:50%;transform:translateX(-50%);z-index:95;background:#fff;color:#09090b;font-weight:800;padding:12px 20px;border-radius:99px;white-space:nowrap;pointer-events:none";
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 1800);
+    }
+    function conferirMetas() {
+      const key = diaAtualKey(), r = appState.relatoriosPorDia?.[key], p = appState.perfil;
+      if (!r) return;
+      r.festas ||= {};
+      [["agua", r.aguaMl, (p.metaAguaL || 2.5) * 1000, "Meta de água batida! 💧"], ["prot", r.proteinasG, p.metaProteinaG || 140, "Meta de proteína batida! 🎯"]].forEach(([id, v, m, t]) => {
+        if (v >= m && !r.festas[id]) { r.festas[id] = true; festejar(t); }
+      });
+    }
+
+    let gravador = null, abrindoMic = false;
+    function pararGravacao(descartar) {
+      if (!gravador) return;
+      if (descartar) gravador.descartar = true;
+      if (gravador.state === "recording") gravador.stop();
+    }
+    // converte a gravação para WAV mono 16 kHz, formato aceito pelo Gemini
+    async function paraWav(blob) {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const audio = await ctx.decodeAudioData(await blob.arrayBuffer());
+      ctx.close();
+      const dados = audio.getChannelData(0), passo = audio.sampleRate / 16000, n = Math.floor(dados.length / passo);
+      const v = new DataView(new ArrayBuffer(44 + n * 2));
+      const txt = (p, t) => [...t].forEach((c, i) => v.setUint8(p + i, c.charCodeAt(0)));
+      txt(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); txt(8, "WAVEfmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+      v.setUint32(24, 16000, true); v.setUint32(28, 32000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); txt(36, "data"); v.setUint32(40, n * 2, true);
+      for (let i = 0; i < n; i++) v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, dados[Math.floor(i * passo)])) * 32767, true);
+      let bin = "";
+      new Uint8Array(v.buffer).forEach((x) => (bin += String.fromCharCode(x)));
+      return btoa(bin);
+    }
+    async function alternarAudio(btn, id) {
+      if (gravador) return pararGravacao();
+      if (abrindoMic || !exigirGemini()) return;
+      abrindoMic = true;
+      let stream;
+      try {
+        stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const rec = new MediaRecorder(stream), partes = [];
+        rec.ondataavailable = (e) => partes.push(e.data);
+        rec.onstop = async () => {
+          clearTimeout(rec.limite);
+          stream.getTracks().forEach((t) => t.stop());
+          gravador = null; btn.classList.remove("gravando"); btn.textContent = "🎤";
+          if (rec.descartar) return;
+          btn.textContent = "⏳"; btn.disabled = true;
+          try {
+            const data = await paraWav(new Blob(partes, { type: rec.mimeType }));
+            const d = await chamarGemini(`Transcreva o áudio em português do Brasil, sem acrescentar nada. Responda só JSON: {"texto":""}. Se não houver fala, texto vazio.`, [{ inlineData: { mimeType: "audio/wav", data } }]);
+            const inp = document.getElementById(id);
+            if (d.texto) inp.value = [inp.value.trim(), d.texto].filter(Boolean).join(" ");
+            else showModal("Não ouvi nada", "Grave de novo, mais perto do microfone.");
+          } catch (e) { showModal("Áudio não enviado", erroGemini(e)); }
+          btn.textContent = "🎤"; btn.disabled = false;
+        };
+        rec.start();
+        gravador = rec; btn.classList.add("gravando"); btn.textContent = "⏹";
+        rec.limite = setTimeout(() => pararGravacao(), 60000);
+      } catch (e) {
+        stream?.getTracks().forEach((t) => t.stop());
+        showModal("Microfone indisponível", "Permita o uso do microfone e abra o app pelo link publicado (https).");
+      } finally { abrindoMic = false; }
+    }
+    function criarMicrofones() {
+      ["food-input", "fim-input", "assistente-input", "cardio-chat-input"].forEach((id) => {
+        const inp = document.getElementById(id), b = document.createElement("button");
+        b.type = "button"; b.textContent = "🎤"; b.setAttribute("aria-label", "Gravar áudio");
+        b.className = "mic shrink-0 rounded-full bg-zinc-800 px-3.5 py-2.5 text-base";
+        b.onclick = () => alternarAudio(b, id);
+        inp.insertAdjacentElement("afterend", b);
+      });
+    }
+
+    let telaAtual = "", fimAtual = null, calculando = false;
+    function mostrarPill() {
+      const p = document.getElementById("pill"), t = appState.treinoAtivo;
+      p.classList.toggle("hidden", !t || /andamento|welcome|step|chat/.test(telaAtual));
+      if (!t) return;
+      const seg = Math.floor((Date.now() - t.inicio) / 1000);
+      p.textContent = `🏋️ Treino em andamento · ${String(Math.floor(seg / 60)).padStart(2, "0")}:${String(seg % 60).padStart(2, "0")}`;
+    }
+
+    const fichasAtuais = () => parseFichasFromTexto(appState.perfil.treinoTexto);
+    const chaveFicha = (f) => f.exercicios.join("|");
+    function kcalDaFicha(idx) {
+      const f = fichasAtuais()[idx] || fichasAtuais()[0];
+      // sem Gemini: MET 5 e cerca de 8 min por exercício
+      return appState.kcalFichas?.[chaveFicha(f)] || Math.round((5 * pesoAtual() * f.exercicios.length * 8) / 60);
+    }
+    async function calcularFichas() {
+      if (calculando || !lerChave() || !appState.perfil.treinoTexto) return;
+      const faltam = fichasAtuais().filter((f) => !appState.kcalFichas?.[chaveFicha(f)]);
+      if (!faltam.length) return;
+      calculando = true;
+      try {
+        const d = await chamarGemini(`Estime o gasto calórico total de cada ficha de musculação para uma pessoa de ${pesoAtual()} kg, com descansos normais. Responda só JSON: {"kcal":[0]}, na mesma ordem.`, [{ text: JSON.stringify(faltam.map((f) => f.exercicios)) }]);
+        faltam.forEach((f, i) => { const k = Math.round(Number(d.kcal?.[i])); if (k > 0 && k < 3000) (appState.kcalFichas ||= {})[chaveFicha(f)] = k; });
+        saveState();
+      } catch (e) {}
+      calculando = false;
+    }
+
+    function renderFim() {
+      const t = appState.relatoriosPorDia[fimAtual.key].treinos[fimAtual.i];
+      document.getElementById("fim-dados").innerHTML = [["⏱ Tempo", `${t.duracaoMin} min`], ["🔥 Calorias", `${t.kcal} kcal`]].map(([n, v]) => `<div class="rounded-2xl border border-blue-500/40 bg-blue-950/40 p-4"><div class="text-xs text-zinc-300">${n}</div><div class="text-2xl font-extrabold text-white">${v}</div></div>`).join("");
+    }
+    function abrirFimTreino(key) {
+      fimAtual = { key, i: appState.relatoriosPorDia[key].treinos.length - 1 };
+      document.getElementById("fim-chat").classList.add("hidden");
+      document.getElementById("fim-msgs").textContent = "";
+      renderFim();
+      goToScreen("screen-treino-fim");
+    }
+    function abrirAssistenteTreino() {
+      if (exigirGemini()) document.getElementById("fim-chat").classList.remove("hidden");
+    }
+    async function ajustarTreino() {
+      const inp = document.getElementById("fim-input"), texto = inp.value.trim(), box = document.getElementById("fim-msgs"), alvo = fimAtual;
+      if (!texto || inp.disabled || !exigirGemini()) return;
+      const r = appState.relatoriosPorDia[alvo.key], t = r.treinos[alvo.i];
+      t.kcalOriginal ||= t.kcal;
+      t.notas = [t.notas, texto].filter(Boolean).join(". ");
+      inp.disabled = true; box.textContent = "Ajustando…";
+      try {
+        const d = await chamarGemini(`Ajuste as calorias de um treino de musculação conforme o que mudou (exercícios ou séries não feitos, extras, cansaço). Responda só JSON: {"kcal":0,"resumo":""}.`, [{ text: JSON.stringify({ exercicios: fichasAtuais().find((f) => f.titulo === t.nome)?.exercicios || t.nome, kcalPrevistas: t.kcalOriginal, mudancas: t.notas }) }]);
+        const k = Math.round(Number(d.kcal));
+        if (!(k >= 0 && k < 3000)) throw new Error("Resposta inválida do Gemini.");
+        r.gastasKcal = Math.max(0, r.gastasKcal - t.kcal + k); t.kcal = k;
+        saveState(); renderFim();
+        box.textContent = `Ajustado ✓ ${d.resumo || ""}`; inp.value = "";
+      } catch (e) { box.textContent = erroGemini(e); }
+      inp.disabled = false;
+    }
+
+    function renderFavoritas() {
+      const el = document.getElementById("minhas-refeicoes"), lista = appState.favoritas || [];
+      el.innerHTML = lista.length ? lista.map((f, i) => `<div class="rounded-2xl border border-amber-500/30 bg-amber-950/20 p-3">
+        <div class="flex items-center gap-3"><input value="${esc(f.nome)}" onchange="renomearFavorita(${i}, this.value)" aria-label="Nome da refeição" class="min-w-0 flex-1 bg-transparent font-bold text-white" /><b class="shrink-0 text-amber-300">${Math.round(f.valores.consumidasKcal)} kcal</b></div>
+        <div class="text-[11px] text-zinc-400">${esc(f.itens.join(", "))}</div>
+        <div class="mt-2 flex gap-4 text-xs font-bold"><button type="button" onclick="usarFavorita(${i})" class="text-emerald-400">+ Registrar hoje</button><button type="button" onclick="apagarFavorita(this, ${i})" class="text-rose-400">Apagar</button></div></div>`).join("")
+        : `<p class="text-xs text-zinc-500">No chat, toque em “Salvar e guardar” para a refeição aparecer aqui.</p>`;
+    }
+    function renomearFavorita(i, nome) { if (nome.trim()) { appState.favoritas[i].nome = nome.trim(); saveState(); } }
+    function apagarFavorita(btn, i) {
+      if (btn.textContent === "Apagar") return (btn.textContent = "Confirmar exclusão");
+      appState.favoritas.splice(i, 1); saveState(); renderFavoritas();
+    }
+    function usarFavorita(i) {
+      checarDia();
+      if (!appState.diaAtivo) return showModal("Dia não iniciado", "Inicie um novo dia para registrar.");
+      const f = appState.favoritas[i], r = relatorioHoje(), u = { ...f.valores, texto: f.nome };
+      somarRefeicao(r, u, 1); (r.refeicoes ||= []).push(u);
+      saveState(); openAlimentacao(); festejar("Refeição registrada ✓");
+    }
+
+    function renderSemana() {
+      const el = document.getElementById("semana");
+      if (!el) return;
+      const [y, m, d] = diaAtualKey().split("-").map(Number);
+      const dias = [...Array(7)].map((_, i) => appState.relatoriosPorDia[getTodayKey(new Date(y, m - 1, d - i))]).filter(Boolean);
+      const treinos = dias.flatMap((r) => r.treinos || []), comida = dias.filter((r) => r.consumidasKcal > 0);
+      const soma = (l, c) => l.reduce((t, x) => t + (x[c] || 0), 0);
+      const media = (c) => comida.length ? Math.round(soma(comida, c) / comida.length) : 0;
+      const itens = [["Dias com treino", `${dias.filter((r) => r.treinos?.length).length}/${appState.perfil.frequencia || 7}`], ["Tempo de treino", `${soma(treinos, "duracaoMin")} min`], ["Calorias gastas", `${soma(treinos, "kcal")} kcal`], ["Média consumida", `${media("consumidasKcal")} kcal`], ["Média de proteína", `${media("proteinasG")} g`], ["Peso atual", `${pesoAtual()} kg`]];
+      el.innerHTML = `<div class="text-sm font-bold text-white">📊 Resumo da semana <span class="text-[11px] font-normal text-zinc-400">últimos 7 dias</span></div><div class="mt-3 grid grid-cols-2 gap-3">${itens.map(([n, v]) => `<div><div class="text-[11px] text-zinc-400">${n}</div><div class="text-lg font-extrabold text-white">${v}</div></div>`).join("")}</div>`;
+    }
+
+    // ao terminar o cadastro: Gemini monta as fichas e estima as calorias
+    async function prepararFichas() {
+      const p = appState.perfil, foto = p.treinoFotoDataUrl?.split(",")[1];
+      if (!lerChave() || (!p.treinoTexto?.trim() && !foto)) return;
+      const antes = p.treinoTexto;
+      try {
+        const parts = [{ text: antes || "Monte a ficha da foto." }];
+        if (foto) parts.push({ inlineData: { mimeType: "image/jpeg", data: foto } });
+        const d = await chamarGemini(`Organize o treino de musculação em fichas, sem inventar exercícios. Responda só JSON: {"fichas":[{"titulo":"Treino A","exercicios":["Supino 4x10 40kg"]}]}`, parts);
+        const linhas = (d.fichas || []).filter((f) => f.exercicios?.length).map((f) => `${f.titulo}: ${f.exercicios.map((e) => String(e).replace(/[<>\n]/g, " ").replace(/,(?!\d)|;/g, " -")).join(", ")}`);
+        if (!linhas.length || p.treinoTexto !== antes) return;
+        p.treinoTexto = linhas.join("\n");
+        saveState();
+        await calcularFichas();
+        showModal("Treino pronto ✅", "Confira suas fichas e as calorias estimadas em Meus Treinos.");
+      } catch (e) { showModal("Treino não interpretado", "Seu texto foi mantido. Você pode tentar de novo em Ajuste de treino."); }
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      atualizarIdadeAutomatica();
+      criarMicrofones();
+      setInterval(mostrarPill, 1000);
+      const t = appState.treinoAtivo;
+      goToScreen(appState.configurado !== false ? "screen-home" : "screen-welcome");
+      checarDia();
+      if (t) { const d = appState.diaAtivo; appState.diaAtivo ||= { dateKey: t.dateKey };
+        appState.treinoAtivo = null; iniciarTreinoEscolhido(t.idx); appState.diaAtivo = d; appState.treinoAtivo = t; saveState(); renderExercicios(); ligarCronometro(); }
+      setInterval(checarDia, 1000);
+      document.addEventListener("visibilitychange", () => { checarDia(); atualizarTimer(); refreshHomeUI(); });
+    });
+  </script>
+</body>
+</html>
